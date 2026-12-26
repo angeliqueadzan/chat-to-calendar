@@ -15,7 +15,7 @@ Proyek **Kelompok 2** — **Fine-Tuning Local LLM** untuk mengekstrak pesan chat
 | Peran | Anggota | NIM | Tanggung Jawab Utama |
 | :--- | :--- | :--- | :--- |
 | **Anggota 1** — Data Engineer | Angelique Adzan | 103012300109 | Desain skema JSON jadwal, generator dataset kustom (`360` data), validasi & formatting ChatML (`train.jsonl`, `sample_dummy_10.jsonl`) |
-| **Anggota 2** — ML / Fine-Tuning Engineer | Annisa Azzahratul Ilmi| 103012300324 | Fine-tuning QLoRA di Google Colab (Unsloth), eksperimen hyperparameter & kurva loss, export model ke GGUF |
+| **Anggota 2** — ML / Fine-Tuning Engineer | Annisa Azzahratul Ilmi| 103012300434 | Fine-tuning QLoRA di Google Colab (Unsloth), eksperimen hyperparameter & kurva loss, export model ke GGUF |
 | **Anggota 3** — Deployment & UI Specialist | Imelda | 103012330535 | Setup Ollama (`Modelfile` Base & Fine-Tuned), bangun UI Gradio *side-by-side* Before vs After |
 | **Anggota 4** — Data Quality, QA & Tech Writer | Michelina Patricia Simangunsong | 103012300223 | EDA & visualisasi dataset, pembuatan `test.jsonl` (30–50 soal unseen), benchmark evaluasi otomatis, dan laporan tutorial |
 
