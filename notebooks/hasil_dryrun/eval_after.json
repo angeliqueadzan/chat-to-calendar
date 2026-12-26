@@ -1,0 +1,37 @@
+{
+  "score": {
+    "json_valid": 1.0,
+    "field_accuracy": 0.3125,
+    "exact_match": 0.0
+  },
+  "results": [
+    {
+      "input": "Teman-teman, jadi ya standup pagi tgl 5 Jan 2027 jam 15.30 di Google Meet. Oh iya, agenda terlampir di email ya. Konfirmasi kehadiran ke Teh Sinta ya.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Daily Standup Engineering",
+        "tanggal": "2027-01-05",
+        "waktu_mulai": "15:30",
+        "waktu_selesai": null,
+        "lokasi": "Google Meet",
+        "pic": "Teh Sinta",
+        "catatan": "agenda terlampir di email"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Standup\",\n  \"tanggal\": \"2027-01-05\",\n  \"waktu_mulai\": \"15:30\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Google Meet\",\n  \"pic\": \"Teman-teman\",\n  \"catatan\": \"Konfirmasi kehadiran ke Teh Sinta\"\n}\n```"
+    },
+    {
+      "input": "alhamdulillah nilai UTS udah keluar guys",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Nilai UTS\",\n  \"tanggal\": \"2023-05-15\",\n  \"waktu_mulai\": \"10:00\",\n  \"waktu_selesai\": \"11:00\"\n}\n```"
+    }
+  ]
+}
