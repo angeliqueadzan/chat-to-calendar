@@ -1,0 +1,1419 @@
+{
+  "score": {
+    "json_valid": 1.0,
+    "field_accuracy": 0.99,
+    "exact_match": 0.94,
+    "is_event_accuracy": 0.99,
+    "non_event_accuracy": 0.967741935483871,
+    "nama_acara_accuracy": 0.9855072463768116
+  },
+  "salah_per_kolom": {
+    "lokasi": 2,
+    "catatan": 1,
+    "nama_acara": 2,
+    "tanggal": 2,
+    "is_event": 1
+  },
+  "results": [
+    {
+      "input": "turnamen mobile legend Jumat ini jam 16.00 di Discord ya",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Turnamen mobile legend",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": "16:00",
+        "waktu_selesai": null,
+        "lokasi": "Discord",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Turnamen mobile legend\",\"tanggal\":\"Jumat ini\",\"waktu_mulai\":\"16:00\",\"waktu_selesai\":null,\"lokasi\":\"Discord\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "latihan tari Jumat jam 16.00 ya, lokasi lapangan basket",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Latihan tari",
+        "tanggal": "Jumat",
+        "waktu_mulai": "16:00",
+        "waktu_selesai": null,
+        "lokasi": "lapangan basket",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Latihan tari\",\"tanggal\":\"Jumat\",\"waktu_mulai\":\"16:00\",\"waktu_selesai\":null,\"lokasi\":\"lapangan basket\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "woy ada bersih-bersih komplek 12 desember 2026 jam 19:30",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bersih-bersih komplek",
+        "tanggal": "2026-12-12",
+        "waktu_mulai": "19:30",
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Bersih-bersih komplek\",\"tanggal\":\"2026-12-12\",\"waktu_mulai\":\"19:30\",\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "pengumpulan proposal ditutup 24 Mei 2027",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Pengumpulan proposal ditutup",
+        "tanggal": "2027-05-24",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Pengumpulan proposal ditutup\",\"tanggal\":\"2027-05-24\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "senam pagi Senin di kafe depan kampus, jam 4 apa 5?",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Senam pagi",
+        "tanggal": "Senin",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "kafe depan kampus",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Senam pagi\",\"tanggal\":\"Senin\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"kafe depan kampus\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "[PENGUMUMAN] Mohon perhatian, berikut detail jadwal kegiatan:\nAcara: Badminton Rutin Mingguan\nHari/Tanggal: Jumat ini\nWaktu: 20.00 WIB s.d. 22.00 WIB\nTempat: Kantin Asrama Putra\nCatatan: bayar di tempat",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Badminton Rutin Mingguan",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": "22:00",
+        "lokasi": "Kantin Asrama Putra",
+        "pic": null,
+        "catatan": "bayar di tempat"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Badminton Rutin Mingguan\",\"tanggal\":\"Jumat ini\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":\"22:00\",\"lokasi\":\"Kantin Asrama Putra\",\"pic\":null,\"catatan\":\"bayar di tempat\"}"
+    },
+    {
+      "input": "senam pagi 7 Mei 2027 pukul 14.00 s/d 16.00 di lab fisika (jangan telat)",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Senam pagi",
+        "tanggal": "2027-05-07",
+        "waktu_mulai": "14:00",
+        "waktu_selesai": "16:00",
+        "lokasi": "lab fisika",
+        "pic": null,
+        "catatan": "jangan telat"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Senam pagi\",\"tanggal\":\"2027-05-07\",\"waktu_mulai\":\"14:00\",\"waktu_selesai\":\"16:00\",\"lokasi\":\"lab fisika\",\"pic\":null,\"catatan\":\"jangan telat\"}"
+    },
+    {
+      "input": "Halo rek, jangan lupa ada study jam cloud di YouTube Live. Konfirmasi kehadiran ke Mas Fajar ya.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Study jam cloud",
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "YouTube Live",
+        "pic": "Mas Fajar",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Study jam cloud\",\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"YouTube Live\",\"pic\":\"Mas Fajar\",\"catatan\":null}"
+    },
+    {
+      "input": "reminder nobar 16 Januari 2027 12.00 sampai 14.00 di taman kampus, hub Pak Budi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Nobar",
+        "tanggal": "2027-01-16",
+        "waktu_mulai": "12:00",
+        "waktu_selesai": "14:00",
+        "lokasi": "taman kampus",
+        "pic": "Pak Budi",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Nobar\",\"tanggal\":\"2027-01-16\",\"waktu_mulai\":\"12:00\",\"waktu_selesai\":\"14:00\",\"lokasi\":\"taman kampus\",\"pic\":\"Pak Budi\",\"catatan\":null}"
+    },
+    {
+      "input": "temen2 ada sharing session LLM hari ini tempat Auditorium Telkom University cp Budi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Sharing session LLM",
+        "tanggal": "Hari ini",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Auditorium Telkom University",
+        "pic": "Budi",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Sharing session LLM\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Auditorium Telkom University\",\"pic\":\"Budi\",\"catatan\":null}"
+    },
+    {
+      "input": "GAS RESPONSI KALKULUS NTR MLM JAM 9 MLM DI GOOGLE MEET",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Responsi kalkulus",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "21:00",
+        "waktu_selesai": null,
+        "lokasi": "GOOGLE MEET",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Responsi kalkulus\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":\"21:00\",\"waktu_selesai\":null,\"lokasi\":\"GOOGLE MEET\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "rapat hima 17 Juni 2027 jam 10.00-12.00 di studio 2, CP Bu Dewi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Rapat hima",
+        "tanggal": "2027-06-17",
+        "waktu_mulai": "10:00",
+        "waktu_selesai": "12:00",
+        "lokasi": "studio 2",
+        "pic": "Bu Dewi",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Rapat hima\",\"tanggal\":\"2027-06-17\",\"waktu_mulai\":\"10:00\",\"waktu_selesai\":\"12:00\",\"lokasi\":\"studio 2\",\"pic\":\"Bu Dewi\",\"catatan\":null}"
+    },
+    {
+      "input": "bakti sosial Jumat jam 18.00 di ruang rapat lantai 3 ya",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bakti sosial",
+        "tanggal": "Jumat",
+        "waktu_mulai": "18:00",
+        "waktu_selesai": null,
+        "lokasi": "ruang rapat lantai 3",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Bakti sosial\",\"tanggal\":\"Jumat\",\"waktu_mulai\":\"18:00\",\"waktu_selesai\":null,\"lokasi\":\"ruang rapat lantai 3\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Halo semuanya, yuk ikut dinner perpisahan 15/12/2026 jam 8 malem sampai jam 10 malem di Kafe Kopi Kenangan Bojongsoang. Konfirmasi kehadiran ke Kak Nisa ya.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Dinner perpisahan",
+        "tanggal": "2026-12-15",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": "22:00",
+        "lokasi": "Kafe Kopi Kenangan Bojongsoang",
+        "pic": "Kak Nisa",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Dinner perpisahan\",\"tanggal\":\"2026-12-15\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":\"22:00\",\"lokasi\":\"Kafe Kopi Kenangan Bojongsoang\",\"pic\":\"Kak Nisa\",\"catatan\":null}"
+    },
+    {
+      "input": "woy ada review sprint kamis 17 des pukul 20.00 wib di Zoom Meeting pic Bu Dewi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Review sprint",
+        "tanggal": "Kamis, 17 Desember",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": null,
+        "lokasi": "Zoom Meeting",
+        "pic": "Bu Dewi",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Review sprint\",\"tanggal\":\"Kamis, 17 Desember\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":null,\"lokasi\":\"Zoom Meeting\",\"pic\":\"Bu Dewi\",\"catatan\":null}"
+    },
+    {
+      "input": "Guys jangan lupa kuis ASD Sabtu 19 Des 10.00 s/d 12.00 di Ruang Rapat Dekanat CP Pak RT (open book)",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kuis ASD",
+        "tanggal": "Sabtu, 19 Desember",
+        "waktu_mulai": "10:00",
+        "waktu_selesai": "12:00",
+        "lokasi": "Ruang Rapat Dekanat",
+        "pic": "Pak RT",
+        "catatan": "open book"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kuis ASD\",\"tanggal\":\"Sabtu, 19 Desember\",\"waktu_mulai\":\"10:00\",\"waktu_selesai\":\"12:00\",\"lokasi\":\"Ruang Rapat Dekanat CP\",\"pic\":\"Pak RT\",\"catatan\":\"open book\"}"
+    },
+    {
+      "input": "Assalamualaikum, diinfokan jadwal webinar local LLM dilaksanakan 16.30 WIB s/d 18.00 WIB di YouTube Live.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Webinar local LLM",
+        "tanggal": null,
+        "waktu_mulai": "16:30",
+        "waktu_selesai": "18:00",
+        "lokasi": "YouTube Live",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Webinar local LLM\",\"tanggal\":null,\"waktu_mulai\":\"16:30\",\"waktu_selesai\":\"18:00\",\"lokasi\":\"YouTube Live\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "info ada buka bersama jumat ini jam 19.00 wib",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Buka bersama",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": "19:00",
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Buka bersama\",\"tanggal\":\"Jumat ini\",\"waktu_mulai\":\"19:00\",\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "foto wisuda Besok ya di ruang rapat lantai 3, jamnya nyusul",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Foto wisuda",
+        "tanggal": "Besok",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "ruang rapat lantai 3",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Foto wisuda\",\"tanggal\":\"Besok\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"ruang rapat lantai 3\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "AYO KERKOM LUSA JAM 9 MLM DI MASJID KAMPUS",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kerkom",
+        "tanggal": "Lusa",
+        "waktu_mulai": "21:00",
+        "waktu_selesai": null,
+        "lokasi": "MASJID KAMPUS",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kerkom\",\"tanggal\":\"Lusa\",\"waktu_mulai\":\"21:00\",\"waktu_selesai\":null,\"lokasi\":\"MASJID KAMPUS\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Assalamualaikum Wr. Wb. Diinformasikan kepada seluruh peserta/anggota mengenai jadwal kegiatan berikut:\nAcara: Review Desain UI/UX Aplikasi\nHari/Tanggal: Rabu 16 Des\nWaktu: 16.30 WIB s/d 18.00 WIB\nTempat: Microsoft Teams",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Review Desain UI/UX Aplikasi",
+        "tanggal": "Rabu, 16 Desember",
+        "waktu_mulai": "16:30",
+        "waktu_selesai": "18:00",
+        "lokasi": "Microsoft Teams",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Review Desain UI/UX Aplikasi\",\"tanggal\":\"Rabu, 16 Desember\",\"waktu_mulai\":\"16:30\",\"waktu_selesai\":\"18:00\",\"lokasi\":\"Microsoft Teams\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "peminjaman alat ditutup 20 Juni 2027",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Peminjaman alat ditutup",
+        "tanggal": "2027-06-20",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Peminjaman alat ditutup\",\"tanggal\":\"2027-06-20\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "gas mentoring Jumat ini di perpustakaan ga? enaknya jam 4 atau 5",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Mentoring",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "perpustakaan",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Mentoring\",\"tanggal\":\"Jumat ini\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"perpustakaan ga\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "buka stand 15 Maret 2027 pukul 9.00 s/d 11.00 di kafe depan kampus (bayar di tempat)",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Buka stand",
+        "tanggal": "2027-03-15",
+        "waktu_mulai": "09:00",
+        "waktu_selesai": "11:00",
+        "lokasi": "kafe depan kampus",
+        "pic": null,
+        "catatan": "bayar di tempat"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Buka stand\",\"tanggal\":\"2027-03-15\",\"waktu_mulai\":\"09:00\",\"waktu_selesai\":\"11:00\",\"lokasi\":\"kafe depan kampus\",\"pic\":null,\"catatan\":\"bayar di tempat\"}"
+    },
+    {
+      "input": "mentoring Minggu jam 11.00 ya, lokasi lapangan basket",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Mentoring",
+        "tanggal": "Minggu",
+        "waktu_mulai": "11:00",
+        "waktu_selesai": null,
+        "lokasi": "lapangan basket",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Mentoring\",\"tanggal\":\"Minggu\",\"waktu_mulai\":\"11:00\",\"waktu_selesai\":null,\"lokasi\":\"lapangan basket\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "All, kita ada kerkel tugas 10 Januari 2027 pukul 19.00 WIB di Kafe Kopi Kenangan Bojongsoang.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kerkel tugas",
+        "tanggal": "2027-01-10",
+        "waktu_mulai": "19:00",
+        "waktu_selesai": null,
+        "lokasi": "Kafe Kopi Kenangan Bojongsoang",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kerkel tugas\",\"tanggal\":\"2027-01-10\",\"waktu_mulai\":\"19:00\",\"waktu_selesai\":null,\"lokasi\":\"Kafe Kopi Kenangan Bojongsoang\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "temen2 ada rapat panitia ospek 16.30 wib - 18.00 wib tempat TULT 0612 pic Bu Ratna",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Rapat panitia ospek",
+        "tanggal": null,
+        "waktu_mulai": "16:30",
+        "waktu_selesai": "18:00",
+        "lokasi": "TULT 0612",
+        "pic": "Bu Ratna",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Rapat panitia ospek\",\"tanggal\":null,\"waktu_mulai\":\"16:30\",\"waktu_selesai\":\"18:00\",\"lokasi\":\"TULT 0612\",\"pic\":\"Bu Ratna\"}"
+    },
+    {
+      "input": "Reminder review sprint 20 Desember 2026 15.30 - 17.00",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Review sprint",
+        "tanggal": "2026-12-20",
+        "waktu_mulai": "15:30",
+        "waktu_selesai": "17:00",
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Review sprint\",\"tanggal\":\"2026-12-20\",\"waktu_mulai\":\"15:30\",\"waktu_selesai\":\"17:00\",\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "rujakan 19 Maret 2027 pukul 14.00 s/d 16.00 di GOR Telkom (jangan telat)",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Rujakan",
+        "tanggal": "2027-03-19",
+        "waktu_mulai": "14:00",
+        "waktu_selesai": "16:00",
+        "lokasi": "GOR Telkom",
+        "pic": null,
+        "catatan": "jangan telat"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Rujakan\",\"tanggal\":\"2027-03-19\",\"waktu_mulai\":\"14:00\",\"waktu_selesai\":\"16:00\",\"lokasi\":\"GOR Telkom\",\"pic\":null,\"catatan\":\"jangan telat\"}"
+    },
+    {
+      "input": "tryout toefl lusa jam 7.00 ya, lokasi lab fisika",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Tryout toefl",
+        "tanggal": "Lusa",
+        "waktu_mulai": "07:00",
+        "waktu_selesai": null,
+        "lokasi": "lab fisika",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Tryout toefl\",\"tanggal\":\"Lusa\",\"waktu_mulai\":\"07:00\",\"waktu_selesai\":null,\"lokasi\":\"lab fisika\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "futsal 19 Maret jam 12.00 di Zoom ya",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Futsal",
+        "tanggal": "19 Maret",
+        "waktu_mulai": "12:00",
+        "waktu_selesai": null,
+        "lokasi": "Zoom",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Futsal\",\"tanggal\":\"19 Maret\",\"waktu_mulai\":\"12:00\",\"waktu_selesai\":null,\"lokasi\":\"Zoom\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Reminder rapat panitia 17an 18 Desember 2026 di Pendopo Kelurahan",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Rapat panitia 17an",
+        "tanggal": "2026-12-18",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Pendopo Kelurahan",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Rapat panitia\",\"tanggal\":\"2026-12-18\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Pendopo Kelurahan\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "ges ada posyandu RW 05 besok 19.00 wib s.d. 21.00 wib hub Budi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Posyandu RW 05",
+        "tanggal": "Besok",
+        "waktu_mulai": "19:00",
+        "waktu_selesai": "21:00",
+        "lokasi": null,
+        "pic": "Budi",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Posyandu RW 05\",\"tanggal\":\"Besok\",\"waktu_mulai\":\"19:00\",\"waktu_selesai\":\"21:00\",\"lokasi\":null,\"pic\":\"Budi\",\"catatan\":null}"
+    },
+    {
+      "input": "pelatihan excel Kamis di perpustakaan, jam 3 apa 4?",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Pelatihan excel",
+        "tanggal": "Kamis",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "perpustakaan",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Pelatihan excel\",\"tanggal\":\"Kamis\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"perpustakaan\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "INFO KEGIATAN:\nAcara: Kelas Pengganti Machine Learning\nHari/Tanggal: tgl 18 Des 2026\nWaktu: 14.00 WIB - 16.00 WIB\nTempat: Google Meet\nCP/PIC: Bu Ratna\nCatatan: open book",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kelas Pengganti Machine Learning",
+        "tanggal": "2026-12-18",
+        "waktu_mulai": "14:00",
+        "waktu_selesai": "16:00",
+        "lokasi": "Google Meet",
+        "pic": "Bu Ratna",
+        "catatan": "open book"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kelas Pengganti Machine Learning\",\"tanggal\":\"2026-12-18\",\"waktu_mulai\":\"14:00\",\"waktu_selesai\":\"16:00\",\"lokasi\":\"Google Meet\",\"pic\":\"Bu Ratna\",\"catatan\":\"open book\"}"
+    },
+    {
+      "input": "Reminder onboarding anak baru Senin 14 Des pukul 16.30 WIB di Kantor Cabang Sudirman",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Onboarding anak baru",
+        "tanggal": "Senin, 14 Desember",
+        "waktu_mulai": "16:30",
+        "waktu_selesai": null,
+        "lokasi": "Kantor Cabang Sudirman",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Onboarding anak baru\",\"tanggal\":\"Senin, 14 Desember\",\"waktu_mulai\":\"16:30\",\"waktu_selesai\":null,\"lokasi\":\"Kantor Cabang Sudirman\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "jangan lupa open recruitment Jumat ini jam 7.00 bertempat di sekre hima",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Open recruitment",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": "07:00",
+        "waktu_selesai": null,
+        "lokasi": "sekre hima",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Open recruitment\",\"tanggal\":\"Jumat ini\",\"waktu_mulai\":\"07:00\",\"waktu_selesai\":null,\"lokasi\":\"sekre hima\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "guys kelas pengganti tgl 18 di masjid kampus, mulai jam 15.00",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kelas pengganti",
+        "tanggal": "Tanggal 18",
+        "waktu_mulai": "15:00",
+        "waktu_selesai": null,
+        "lokasi": "masjid kampus",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kelas pengganti\",\"tanggal\":\"Tanggal 18\",\"waktu_mulai\":\"15:00\",\"waktu_selesai\":null,\"lokasi\":\"masjid kampus\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "INFO KEGIATAN:\nAcara: Nongkrong & Ngopi Bareng\nHari/Tanggal: bsk\nWaktu: 15.30 s/d 17.00\nTempat: Restoran Ampera Soekarno Hatta\nCP/PIC: Ketua Kelas",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Nongkrong & Ngopi Bareng",
+        "tanggal": "Besok",
+        "waktu_mulai": "15:30",
+        "waktu_selesai": "17:00",
+        "lokasi": "Restoran Ampera Soekarno Hatta",
+        "pic": "Ketua Kelas",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Nongkrong & Ngopi Bareng\",\"tanggal\":\"Besok\",\"waktu_mulai\":\"15:30\",\"waktu_selesai\":\"17:00\",\"lokasi\":\"Restoran Ampera Soekarno Hatta\",\"pic\":\"Ketua Kelas\",\"catatan\":null}"
+    },
+    {
+      "input": "guys pelatihan excel 8 Juni di kafe depan kampus, mulai jam 15.00",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Pelatihan excel",
+        "tanggal": "8 Juni",
+        "waktu_mulai": "15:00",
+        "waktu_selesai": null,
+        "lokasi": "kafe depan kampus",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Pelatihan excel\",\"tanggal\":\"8 Juni\",\"waktu_mulai\":\"15:00\",\"waktu_selesai\":null,\"lokasi\":\"kafe depan kampus\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "voting ketua ditutup 2 Mei 2027",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Voting ketua ditutup",
+        "tanggal": "2027-05-02",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Voting ketua ditutup\",\"tanggal\":\"2027-05-02\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "deadline voting ketua 26 Juni 2027",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Deadline voting ketua",
+        "tanggal": "2027-06-26",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Deadline voting ketua\",\"tanggal\":\"2027-06-26\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "GAS BIMBINGAN NTR MLM JAM 7 MLM DI LOBI GKU",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bimbingan",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "19:00",
+        "waktu_selesai": null,
+        "lokasi": "LOBI GKU",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Bimbingan\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":\"19:00\",\"waktu_selesai\":null,\"lokasi\":\"LOBI GKU\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Halo semuanya, kita ada gotong royong warga hari ini jam 15.30 di Balai Warga RT 03. Oh iya, bawa peralatan kebersihan ya. Konfirmasi kehadiran ke Pak Hendra ya.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Gotong royong warga",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "15:30",
+        "waktu_selesai": null,
+        "lokasi": "Balai Warga RT 03",
+        "pic": "Pak Hendra",
+        "catatan": "bawa peralatan kebersihan"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Gotong royong warga\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":\"15:30\",\"waktu_selesai\":null,\"lokasi\":\"Balai Warga RT 03\",\"pic\":\"Pak Hendra\",\"catatan\":\"bawa peralatan kebersihan\"}"
+    },
+    {
+      "input": "reminder bakti sosial 22 April 2027 15.00 sampai 17.00 di kosan Bayu, hub Teh Sinta",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bakti sosial",
+        "tanggal": "2027-04-22",
+        "waktu_mulai": "15:00",
+        "waktu_selesai": "17:00",
+        "lokasi": "kosan Bayu",
+        "pic": "Teh Sinta",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Bakti sosial\",\"tanggal\":\"2027-04-22\",\"waktu_mulai\":\"15:00\",\"waktu_selesai\":\"17:00\",\"lokasi\":\"kosan Bayu\",\"pic\":\"Teh Sinta\",\"catatan\":null}"
+    },
+    {
+      "input": "GAS PELATIHAN EXCEL BSK JAM 8 MLM DI LOBI GKU",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Pelatihan excel",
+        "tanggal": "Besok",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": null,
+        "lokasi": "LOBI GKU",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Pelatihan excel\",\"tanggal\":\"Besok\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":null,\"lokasi\":\"LOBI GKU\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "GAS RAPAT HIMA NTR MLM JAM 8 MLM DI KOSAN BAYU",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Rapat hima",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": null,
+        "lokasi": "KOSAN BAYU",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Rapat hima\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":null,\"lokasi\":\"KOSAN BAYU\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "kerkom Sabtu jam 18.00 di Discord ya",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kerkom",
+        "tanggal": "Sabtu",
+        "waktu_mulai": "18:00",
+        "waktu_selesai": null,
+        "lokasi": "Discord",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kerkom\",\"tanggal\":\"Sabtu\",\"waktu_mulai\":\"18:00\",\"waktu_selesai\":null,\"lokasi\":\"Discord\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "donor darah Selasa di Saraga, jam 3 apa 4?",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Donor darah",
+        "tanggal": "Selasa",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Saraga",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Donor darah\",\"tanggal\":\"Selasa\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Saraga\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Guys, jadi ya presentasi tubes GenAI nanti 16.30 WIB s.d. 18.00 WIB di Google Meet. Oh iya, absen dibuka 15 menit ya.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Presentasi tubes GenAI",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "16:30",
+        "waktu_selesai": "18:00",
+        "lokasi": "Google Meet",
+        "pic": null,
+        "catatan": "absen dibuka 15 menit"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Presentasi tubes GenAI\",\"tanggal\":null,\"waktu_mulai\":\"16:30\",\"waktu_selesai\":\"18:00\",\"lokasi\":\"Google Meet\",\"pic\":null,\"catatan\":\"absen dibuka 15 menit\"}"
+    },
+    {
+      "input": "nobar Jumat ini di Saraga, jam 2 apa 3?",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Nobar",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Saraga",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Nobar\",\"tanggal\":\"Jumat ini\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Saraga\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "tryout toefl Jumat ini di Saraga, jam 1 apa 2?",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Tryout toefl",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Saraga",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Tryout toefl\",\"tanggal\":\"Jumat ini\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Saraga\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Halo semuanya, jangan lupa ada jadwal posyandu 5 Januari 2027 di Rumah Nenek di Antapani. Kalau ada yg ditanyain bisa chat Budi.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Jadwal posyandu",
+        "tanggal": "2027-01-05",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Rumah Nenek di Antapani",
+        "pic": "Budi",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Jadwal posyandu\",\"tanggal\":\"2027-01-05\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Rumah Nenek di Antapani\",\"pic\":\"Budi\",\"catatan\":null}"
+    },
+    {
+      "input": "Info webinar local LLM hr ini",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Webinar local LLM",
+        "tanggal": "Hari ini",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Webinar local LLM\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "all ada kerkel tugas 18-12-2026 lok Restoran Ampera Soekarno Hatta hub Mas Fajar",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kerkel tugas",
+        "tanggal": "2026-12-18",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Restoran Ampera Soekarno Hatta",
+        "pic": "Mas Fajar",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kerkel tugas\",\"tanggal\":\"2026-12-18\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Restoran Ampera Soekarno Hatta\",\"pic\":\"Mas Fajar\",\"catatan\":null}"
+    },
+    {
+      "input": "guys rujakan 15 Februari di kafe depan kampus, mulai jam 11.00",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Rujakan",
+        "tanggal": "15 Februari",
+        "waktu_mulai": "11:00",
+        "waktu_selesai": null,
+        "lokasi": "kafe depan kampus",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Rujakan\",\"tanggal\":\"15 Februari\",\"waktu_mulai\":\"11:00\",\"waktu_selesai\":null,\"lokasi\":\"kafe depan kampus\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "[PENGUMUMAN] Mohon perhatian, berikut detail jadwal kegiatan:\nAcara: Wawancara Calon Pengurus BEM\nHari/Tanggal: 5 Januari 2027\nWaktu: 20.00 WIB s/d 22.00 WIB\nTempat: Zoom Meeting\nCP/PIC: Kak Nisa",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Wawancara Calon Pengurus BEM",
+        "tanggal": "2027-01-05",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": "22:00",
+        "lokasi": "Zoom Meeting",
+        "pic": "Kak Nisa",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Wawancara Calon Pengurus BEM\",\"tanggal\":\"2027-01-05\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":\"22:00\",\"lokasi\":\"Zoom Meeting\",\"pic\":\"Kak Nisa\",\"catatan\":null}"
+    },
+    {
+      "input": "guys kunjungan industri tgl 3 di masjid kampus, mulai jam 14.00",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kunjungan industri",
+        "tanggal": "Tanggal 3",
+        "waktu_mulai": "14:00",
+        "waktu_selesai": null,
+        "lokasi": "masjid kampus",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kunjungan industri\",\"tanggal\":\"Tanggal 3\",\"waktu_mulai\":\"14:00\",\"waktu_selesai\":null,\"lokasi\":\"masjid kampus\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "makrab tgl 9 jam 10.00 di perpustakaan ya",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Makrab",
+        "tanggal": "Tanggal 9",
+        "waktu_mulai": "10:00",
+        "waktu_selesai": null,
+        "lokasi": "perpustakaan",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Makrab\",\"tanggal\":\"Tanggal 9\",\"waktu_mulai\":\"10:00\",\"waktu_selesai\":null,\"lokasi\":\"perpustakaan\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Teman-teman, kita ada konsultasi skripsi 14/02/2027 pukul 20.00 WIB di Ruang Rapat Dekanat. Kalau ada yg ditanyain bisa chat Aulia.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Konsultasi skripsi",
+        "tanggal": "2027-02-14",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": null,
+        "lokasi": "Ruang Rapat Dekanat",
+        "pic": "Aulia",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Konsultasi skripsi\",\"tanggal\":\"2027-02-14\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":null,\"lokasi\":\"Ruang Rapat Dekanat\",\"pic\":\"Aulia\",\"catatan\":null}"
+    },
+    {
+      "input": "info ada quiz struktur data 05/01/2027 15.30 s/d 17.00 lok Auditorium Damar kumpulkan laporan sebelum mulai",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Quiz struktur data",
+        "tanggal": "2027-01-05",
+        "waktu_mulai": "15:30",
+        "waktu_selesai": "17:00",
+        "lokasi": "Auditorium Damar",
+        "pic": null,
+        "catatan": "kumpulkan laporan sebelum mulai"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Quiz struktur data\",\"tanggal\":\"2027-01-05\",\"waktu_mulai\":\"15:30\",\"waktu_selesai\":\"17:00\",\"lokasi\":\"Auditorium Damar\",\"pic\":null,\"catatan\":\"kumpulkan laporan sebelum mulai\"}"
+    },
+    {
+      "input": "Assalamualaikum Wr. Wb. Diinformasikan kepada seluruh peserta/anggota mengenai jadwal kegiatan berikut:\nAcara: Makan Malam Perpisahan Magang\nHari/Tanggal: 10 Jan 2027\nWaktu: 08.00 WIB s.d. 10.00 WIB\nTempat: Warkop Upnormal Cihampelas\nCatatan: bawa raket sendiri",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Makan Malam Perpisahan Magang",
+        "tanggal": "2027-01-10",
+        "waktu_mulai": "08:00",
+        "waktu_selesai": "10:00",
+        "lokasi": "Warkop Upnormal Cihampelas",
+        "pic": null,
+        "catatan": "bawa raket sendiri"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Makan Malam Perpisahan Magang\",\"tanggal\":\"2027-01-10\",\"waktu_mulai\":\"08:00\",\"waktu_selesai\":\"10:00\",\"lokasi\":\"Warkop Upnormal Cihampelas\",\"pic\":null,\"catatan\":\"bawa raket sendiri\"}"
+    },
+    {
+      "input": "GAS BAKTI SOSIAL NTR MLM JAM 8 MLM DI RUANG RAPAT LANTAI 3",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bakti sosial",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": null,
+        "lokasi": "RUANG RAPAT LANTAI 3",
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Bakti sosial\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":\"20:00\",\"waktu_selesai\":null,\"lokasi\":\"RUANG RAPAT LANTAI 3\",\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Assalamualaikum, diinfokan jadwal bahas desain aplikasi dilaksanakan pada 18 Desember 2026 16.30 WIB s.d. 18.00 WIB. Koordinasi dapat menghubungi Teh Sinta. Harap diperhatikan: siapkan update progres masing-masing.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bahas desain aplikasi",
+        "tanggal": "2026-12-18",
+        "waktu_mulai": "16:30",
+        "waktu_selesai": "18:00",
+        "lokasi": null,
+        "pic": "Teh Sinta",
+        "catatan": "siapkan update progres masing-masing"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Bahas desain aplikasi\",\"tanggal\":\"2026-12-18\",\"waktu_mulai\":\"16:30\",\"waktu_selesai\":\"18:00\",\"lokasi\":null,\"pic\":\"Teh Sinta\",\"catatan\":\"siapkan update progres masing-masing\"}"
+    },
+    {
+      "input": "[PENGUMUMAN] Mohon perhatian, berikut detail jadwal kegiatan:\nAcara: Posyandu Balita RW 05\nHari/Tanggal: tgl 18 Des 2026\nWaktu: 08.00 WIB s/d 10.00 WIB\nTempat: Lapangan Voli RW 05\nCP/PIC: Bang Reza",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Posyandu Balita RW 05",
+        "tanggal": "2026-12-18",
+        "waktu_mulai": "08:00",
+        "waktu_selesai": "10:00",
+        "lokasi": "Lapangan Voli RW 05",
+        "pic": "Bang Reza",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Posyandu Balita RW 05\",\"tanggal\":\"2026-12-18\",\"waktu_mulai\":\"08:00\",\"waktu_selesai\":\"10:00\",\"lokasi\":\"Lapangan Voli RW 05\",\"pic\":\"Bang Reza\",\"catatan\":null}"
+    },
+    {
+      "input": "Perhatian untuk seluruh kelas, jadwal meetup dev bandung dilaksanakan pada 15 Desember 2026 pukul 10.00 di Zoom Meeting. Koordinasi dapat menghubungi Aulia. Harap diperhatikan: kuota terbatas.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Meetup dev bandung",
+        "tanggal": "2026-12-15",
+        "waktu_mulai": "10:00",
+        "waktu_selesai": null,
+        "lokasi": "Zoom Meeting",
+        "pic": "Aulia",
+        "catatan": "kuota terbatas"
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Meetup dev bandung\",\"tanggal\":\"2026-12-15\",\"waktu_mulai\":\"10:00\",\"waktu_selesai\":null,\"lokasi\":\"Zoom Meeting\",\"pic\":\"Aulia\",\"catatan\":\"kuota terbatas\"}"
+    },
+    {
+      "input": "Halo rek, nanti ada bukber kelas hari Minggu di Lapangan Futsal Progresif. Konfirmasi kehadiran ke Mas Fajar ya.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bukber kelas",
+        "tanggal": "Minggu",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Lapangan Futsal Progresif",
+        "pic": "Mas Fajar",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Bukber kelas\",\"tanggal\":\"Minggu\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":\"Lapangan Futsal Progresif\",\"pic\":\"Mas Fajar\",\"catatan\":null}"
+    },
+    {
+      "input": "Info kumpul arisan tgl 5 Jan 2027 jam 15.30",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kumpul arisan",
+        "tanggal": "2027-01-05",
+        "waktu_mulai": "15:30",
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kumpul arisan\",\"tanggal\":\"2027-01-05\",\"waktu_mulai\":\"15:30\",\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "Halo rek, kita ada kuis ASD hr ini jam 14.00 WIB. Konfirmasi kehadiran ke Rizky ya.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kuis ASD",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "14:00",
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": "Rizky",
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Kuis ASD\",\"tanggal\":\"Hari ini\",\"waktu_mulai\":\"14:00\",\"waktu_selesai\":null,\"lokasi\":null,\"pic\":\"Rizky\",\"catatan\":null}"
+    },
+    {
+      "input": "mentoring bulan lalu lebih rame sih",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "ada info nobar ga?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "buka stand tadi pagi seru parah",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "open recruitment hari ini jadi ga sih?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "bakti sosial boleh bawa temen ga?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "sharing session batal gara2 ujan",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "rujakan di mana sih tempatnya?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "lomba poster boleh bawa temen ga?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "otw ya bentar lagi nyampe nih",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "ada yg jual kalkulator bekas ga",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "buka stand kemaren jam 7 molor lama bgt",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "wifi perpus lemot parah",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "mentoring jadinya kapan?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "printer lab rusak dari Senin",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":true,\"nama_acara\":\"Printer lab rusak\",\"tanggal\":\"Senin\",\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "praktikum kimia boleh bawa temen ga?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "yah sharing session batal lagi",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "makasih yg udah dateng bakti sosial kemarin",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "foto2 makrab kemarin mana ya",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "maaf rujakan dibatalin",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "makasih yg udah dateng mentoring kemarin",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "latihan band bulan lalu lebih rame sih",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "link sharing session nya mana ya?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "tryout toefl jadinya kapan?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "senam pagi minggu lalu capek parah",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "kemarin buka stand rame bgt",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "siapa aja yg ikut jalan sehat kemarin?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "belajar bareng ditunda sampai waktu yg belum pasti",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "workshop desain boleh bawa temen ga?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "foto2 tryout toefl kemarin mana ya",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "jadi buka stand nya batal yaa",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    },
+    {
+      "input": "pelatihan excel minggu lalu capek parah",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "output": "{\"is_event\":false,\"nama_acara\":null,\"tanggal\":null,\"waktu_mulai\":null,\"waktu_selesai\":null,\"lokasi\":null,\"pic\":null,\"catatan\":null}"
+    }
+  ]
+}
