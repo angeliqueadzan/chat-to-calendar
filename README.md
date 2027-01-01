@@ -63,8 +63,19 @@ python scripts/format_to_chatml.py
   - **Link Model GGUF:** *(tambahkan link setelah training selesai)*
 
 ### 3. Deployment Lokal dengan Ollama & Gradio (Anggota 3)
-- Download file `.gguf`, lalu buat model lokal menggunakan `deployment/Modelfile`.
-- Jalankan aplikasi UI Gradio di `deployment/app.py` untuk demo *Before vs After*.
+1. Install Ollama dan Python 3.10 atau lebih baru.
+2. Simpan file model sebagai `deployment/qwen-jadwal.gguf`.
+3. Jalankan dari folder `deployment`:
+
+```bash
+ollama pull qwen2.5:1.5b
+ollama create jadwal-base -f Modelfile.base
+ollama create jadwal-ft -f Modelfile
+pip install -r requirements.txt
+python app.py
+```
+
+4. Buka http://127.0.0.1:7860 untuk demo Before vs After.
 
 ### 4. Evaluasi & Benchmarking (Anggota 4)
 - Jalankan skrip EDA dan evaluasi batch pada `data/processed/test.jsonl` di folder `evaluation/`.
