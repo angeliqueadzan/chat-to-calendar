@@ -1,0 +1,17 @@
+# Model SESUDAH fine-tuning
+FROM ./qwen-jadwal.gguf
+
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
+PARAMETER temperature 0
+PARAMETER num_ctx 2048
+PARAMETER num_predict 256
+
+SYSTEM """Anda adalah sistem ekstraksi jadwal kegiatan dari pesan chat grup berbahasa Indonesia. Tugas Anda adalah mengubah pesan pengumuman atau undangan menjadi objek JSON yang valid sesuai skema berikut tanpa teks tambahan, markdown, atau penjelasan apa pun. Normalisasikan waktu ke format 24-jam HH:MM (misalnya 'jam 4 sore' menjadi '16:00') dan tanggal lengkap ke format YYYY-MM-DD jika tahun disebutkan. Jika pesan bukan merupakan jadwal atau pengumuman kegiatan, kembalikan is_event: false dengan seluruh field lain bernilai null. Field yang tidak disebutkan dalam pesan harus diisi null.
+
+Skema JSON:
+{"is_event": boolean, "nama_acara": string|null, "tanggal": string|null, "waktu_mulai": string|null, "waktu_selesai": string|null, "lokasi": string|null, "pic": string|null, "catatan": string|null}"""
