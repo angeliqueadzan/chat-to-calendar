@@ -1,0 +1,9 @@
+OK: 8 jenis pelanggaran ditolak strict
+LOLOS UJI fake-fence: strict 0%, relaxed 100%, alasan ['code fence']
+LOLOS UJI fake-keyhilang: strict 0%, relaxed 100%, alasan ['key tidak tepat 8']
+LOLOS UJI fake-nonevent-terisi: strict 0%, relaxed 100%, alasan ['non-event dengan field non-null']
+LOLOS UJI fake-waktu: strict 0%, relaxed 100%, alasan ['waktu_mulai bukan HH:MM']
+LOLOS UJI model tidak ada di Ollama: ditolak
+LOLOS UJI satu label diubah setelah freeze: ditolak (hash)
+Ollama/model 'jadwal-ft' tidak tersedia; memakai HuggingFace: lora_adapter
+LOLOS UJI fallback HF (generator tiruan)

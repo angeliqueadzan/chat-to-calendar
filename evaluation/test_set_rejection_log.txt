@@ -1,0 +1,86 @@
+LAPORAN PEMBANGUNAN TEST SET
+
+Baris: 50 | event: 35 | non-event: 15
+Skeleton unik: 50 | baris dengan skeleton duplikat: 0
+Skeleton tidak pernah muncul di train.jsonl: 50/50 (terjamin oleh layer 2, jadi bukan ukuran independen)
+Kemiripan ke pesan terdekat (0-1): median 0.47, maks 0.55
+Pembanding, test lama: skeleton ada di train.jsonl 0/40; median kemiripan ke train.jsonl 0.59
+
+Cakupan:
+  event dengan skeleton tidak ada di train (min 15): 35
+  event panjang >=100 karakter (min 10): 16
+  event typo dengan token di luar kosakata train (min 5): 5
+  event lokasi=null dan pic=null (min 3): 5
+Kategori event: akademik 6, organisasi 6, kantor 6, komunitas 6, sosial 6, keluarga 5
+
+Kandidat diperiksa: 60
+  ditolak exact: 0 | skeleton: 1 | too similar: 0 | duplikat internal: 0
+  lolos tetapi cadangan tidak terpakai: 9
+
+Kontrol positif (bukan bagian dari hitungan kandidat):
+  salinan huruf besar: tertangkap (exact)
+  angka/tanggal diganti: tertangkap (skeleton)
+  slot diganti: tertangkap (skeleton)
+  disisipi satu kata: tertangkap (similar)
+
+Rincian per kandidat (status | asal | kemiripan | pesan || pesan terdekat atau kembaran skeleton):
+DIPAKAI | utama | 0.43 | Diberitahukan kepada mahasiswa kelas IF-46-05, kuliah tamu keamanan siber akan digelar 8 Maret 2027 pukul 09.00-11.30 di Gedung Panehan. Narahubung Bu Sari. Mohon kenakan kemeja berkerah. || reminder latihan tari 8 maret 2027 9 00 sampai 11 00 di ruang a201 hub teh sinta
+DIPAKAI | utama | 0.44 | gaess kuis jarkom jd bsk jm setengah 9 pagi yaa, ruangnya ttp KU1.02.07, siapin kalkulator || gas workshop desain bsk jam 8 mlm di lapangan basket
+DIPAKAI | utama | 0.55 | sidang proposal gelombang dua jatuh pada 22 April 2027 || pengumpulan proposal ditutup 12 februari 2027
+DIPAKAI | utama | 0.42 | Buat yang ambil matkul statistika: tutorial tambahan diadakan Kamis ini mulai 15.45 sampai 17.15, tempatnya selasar perpustakaan, hubungi Kak Wulan. || reminder seminar karir 8 juni 2027 16 00 sampai 18 00 di taman kampus hub kak dina
+DIPAKAI | utama | 0.51 | pengumpulan laporan magang paling lambat 30 April 2027 pukul 16.00, serahkan ke Pak Yusuf di loket akademik || sparing basket 20 april 2027 pukul 10 00 s d 12 00 di aula fri bawa alat tulis
+DIPAKAI | utama | 0.50 | praktikum fisdas mnggu dpn dii lab optik yaaw, mulainya jm 1 siang || praktikum kimia besok di lapangan basket jam 1 apa 2
+DIPAKAI | utama | 0.44 | [UNDANGAN] Seluruh pengurus diharapkan hadir pada sidang pleno tengah periode, Sabtu, 13 Februari, pukul 08.00 sampai 12.00, bertempat di Aula Fakultas Ekonomi. Wajib memakai jas almamater. || perhatian untuk seluruh kelas jadwal nugas bareng dilaksanakan pada kamis 17 des 20 00 wib sampai 22 00 wib di lapangan futsal progresif
+DIPAKAI | utama | 0.43 | anak divisi humas, nanti malam ini kumpul bahas sponsorship jam 8 ya, di basecamp UKM, yg telat traktir gorengan || nanti ada kumpul ngopi 10 jan 2027 jam 10 00 di kantin asrama putra
+DIPAKAI | utama | 0.41 | LDKS angkatan baru fix 17-04-2027 di Bumi Perkemahan Ranca Upas, koordinator lapangan: Bang Fikri, bawa jaket tebal dan obat pribadi || seminar karir 12 juni 2027 pukul 10 00 s d 12 00 di lapangan basket jangan telat
+DIPAKAI | utama | 0.47 | remindr!! upgrading pengurus lusa jm 10 pagi, dresscod batik || jangan lupa mentoring tgl 28 jam 18 00 di discord
+DIPAKAI | utama | 0.47 | Halo panitia dies natalis, technical rehearsal kita jadwalkan hari Rabu pukul 18.30-21.00 di panggung utama lapangan tengah. Kabari Teh Laras kalau berhalangan. || rapat evaluasi 1 januari 2027 pukul 12 00 s d 14 00 di ruang rapat lantai 3 jangan telat
+DIPAKAI | utama | 0.54 | boleh dong kita foto kepengurusan Jumat ini di tangga rektorat, enaknya jam 3 apa jam 4 nih? || gas mentoring jumat ini di perpustakaan ga enaknya jam 4 atau 5
+DIPAKAI | utama | 0.50 | Rekan-rekan, sosialisasi kebijakan cuti terbaru dilaksanakan 3 Februari 2027 jam 10.00 secara daring lewat Zoho Meeting. Pertanyaan bisa diajukan ke Mbak Ratih dari HR. || perhatian untuk seluruh kelas jadwal bukber kelas dilaksanakan pada 18 desember 2026 jam 19 00 wib di kafe kopi kenangan bojongsoang harap diperhatikan bawa raket sendiri
+DIPAKAI | utama | 0.53 | tim QA, bug bash rilis 3.2 besok 14.00-16.30 di ruang Merapi, bawa device testing masing2 || nanti ada kuis asd 14 02 2027 pukul 16 30 wib di ruang rapat dekanat
+DIPAKAI | utama | 0.47 | retro sprint diadain Jumat besok abis jumatan jam setengah 2 di pantry lt 2 || guys kita ada imunisasi posyandu jumat besok jam 2 siang s d jam 4 sore di balai warga rt 03
+DIPAKAI | utama | 0.46 | Mengingatkan kembali bahwa pelatihan K3 untuk seluruh staf gudang berlangsung pada 24 Maret 2027, pukul 07.30 s.d. 12.00 WIB di Hanggar Logistik. PIC: Pak Wawan. Gunakan sepatu safety. || perhatian untuk seluruh kelas jadwal nugas bareng dilaksanakan pada kamis 17 des 20 00 wib sampai 22 00 wib di lapangan futsal progresif
+DIPAKAI | utama | 0.51 | jgn lupaa stok opname akhir bulan, tgl 29 mulaii jm 8 pagi || jangan lupa belajar bareng tgl 28 jam 8 di kantin teknik
+DIPAKAI | utama | 0.46 | interview kandidat backend dijadwalkan Selasa jam 11.15 via Jitsi || praktikum kimia besok di lapangan basket jam 1 apa 2
+DIPAKAI | utama | 0.46 | OPEN REGISTRATION! Lokakarya menulis ilmiah bersama komunitas Pena Muda, 6 Maret 2027, 13.00-16.00, di Perpustakaan Kota Bandung. Peserta terbatas 40 orang. CP: Kak Bimo || sparing basket 11 maret 2027 pukul 12 00 s d 14 00 di perpustakaan bayar di tempat
+DIPAKAI | utama | 0.43 | ngoding bareng komunitas Rust pekan ini: Sabtu jam 10 pagi, Kedai Dua Lantai Dipatiukur, colokan rebutan jd dateng awal || nobar 27 maret jam 11 pagi di kantin teknik ya
+DITOLAK_skeleton | utama | 0.49 | bedah buku Filosofi Teras, 12 Mei 2027 || pembayaran kas ditutup 15 februari 2027
+DIPAKAI | utama | 0.41 | Teman-teman pegiat fotografi, hunting foto kota tua kita agendakan Minggu depan, kumpul pukul 06.15 di halte Alun-Alun. Hubungi Mas Gilang bila ingin menumpang. || halo teman teman mengingatkan agenda berikut ya acara presentasi proyek besar genai hari tanggal minggu pagi waktu 13 00 wib 15 00 wib tempat ruang rapat dekanat catatan jangan telat
+DIPAKAI | utama | 0.50 | workshop keamanan data 19/03/2027 jm 3 sore onlen di Webex yaak || workshop desain senin jam 19 00 di kosan bayu ya
+DIPAKAI | utama | 0.47 | diskusi film dokumenter bareng Sineas Kampus, Kamis depan jam 7 malam di bioskop mini Gedung Serbaguna || guys diskusi jurnal lusa jam 7 mlm di ruang a201
+DIPAKAI | utama | 0.49 | gas sepedaan Minggu di Tegallega yuk, mau start jam 6 atau jam 7 terserah suara terbanyak || gas mentoring minggu di aula fri ga enaknya jam 1 atau 2
+DIPAKAI | utama | 0.53 | reuni SMP kita jadinya 10 April 2027 jam 11 siang di Saung Bambu Lembang ya, iuran 75rb bayar di lokasi || guys jadi ya demo sprint jam 1 siang di kantor cabang sudirman oh iya wajib on cam ya
+DIPAKAI | utama | 0.48 | mlm ini karaokean di NAV Dago jam 9, gue udah booking || donor darah selasa di saraga jam 3 apa 4
+DIPAKAI | utama | 0.47 | ultah Sasa kita rayain diem2 Sabtu depan jam 7 malem di rooftop kosan Melati, JANGAN BOCOR || nonton bareng jam 7 malem di kosan dito
+DIPAKAI | utama | 0.45 | mancing santuy tgl 16 subuh, ngumpul jm 5 di pom bensin Cileunyi || jangan lupa sparing basket tgl 16 jam 11 di taman kampus
+DIPAKAI | utama | 0.47 | BESOK JOGING SORE JM 4 DI TAMAN LANSIA, BAWA MINUM SENDIRI || guys sparing basket bsk jam 8 mlm di taman kampus
+DIPAKAI | utama | 0.42 | Assalamu'alaikum bapak/ibu warga RW 09, fogging nyamuk DBD akan dilakukan petugas puskesmas pada Senin, 8 Februari mulai pukul 07.00. Mohon tutup makanan dan amankan hewan peliharaan. || assalamualaikum diinfokan jadwal orientasi karyawan baru dilaksanakan pada senin 14 des jam 15 30 di microsoft teams koordinasi dapat menghubungi panitia acara
+DIPAKAI | utama | 0.46 | Bu-ibu, senam lansia dimulai lagi Rabu pagi jam setengah 7 di halaman posko, yg mau ikut kabari Bu Yanti || senam pagi rabu jam 15 00 di lobi gku ya
+DIPAKAI | utama | 0.50 | tujuh bulanan Mbak Rina insyaallah 27 Maret 2027 bada ashar jam 4 di kediaman Ibu Marni || bakti sosial 27 mei 2027 jam 16 00 18 00 di sekre hima cp bu ratna
+DIPAKAI | utama | 0.44 | ronda gabungan mlm ini jm 11, titik kumpul gardu portal timur || rujakan tgl 10 jam 11 pagi di taman kampus ya
+DIPAKAI | utama | 0.47 | halal bihalal trah Wiryo tgl 2 || jalan sehat wajib ikut ga
+DIPAKAI | utama | 0.47 | foto kepengurusan jadinya kapan? kalian maunya jam 3 apa jam 4 sih sebenernya || open recruitment senin di kafe depan kampus jam 5 apa 6
+DIPAKAI | utama | 0.48 | sepedaan yang diomongin itu jadi ga sih? dari tadi ga ada yg jawab || sharing session minggu jam 15 00 di taman kampus ya
+DIPAKAI | utama | 0.40 | Mohon maaf bapak ibu, fogging hari Senin ditiadakan dulu karena petugas puskesmas berhalangan. Jadwal pengganti menyusul. || halo rek yuk ikut nugas bareng senin 14 desember pukul 08 00 wib di lapangan futsal progresif
+DIPAKAI | utama | 0.48 | ges bug bash besok gajadi ya, server staging lg down || gas sparing basket bsk jam 7 mlm di perpustakaan
+DIPAKAI | utama | 0.42 | karaoke mlm ini skip dulu deh, dompet gue menipis || ayo kerkom lusa jam 9 mlm di masjid kampus
+DIPAKAI | utama | 0.40 | sumpah lokakarya sabtu kemarin daging semua materinya, pematerinya asik, sayang gue baru dateng jam 2 jadi ketinggalan sesi awal || guys webinar beasiswa hari ini jam 16 00 di ruang rapat lantai 3
+DIPAKAI | utama | 0.55 | reunian tgl 10 taun lalu pecah bgt sih, masih kebayang || rujakan tgl 10 jam 11 pagi di taman kampus ya
+DIPAKAI | utama | 0.47 | tadi pas retro gue ketiduran 15 menit, ada yg nyadar ga || jadi open recruitment nya batal yaa
+DIPAKAI | utama | 0.47 | eh skrg jam berapa ya, jam hp gue ngaco nunjukin jam 3 || dari jam 1 gue nungguin ojol
+DIPAKAI | utama | 0.53 | loket akademik tuh bukanya jam 8 apa jam 9 sih? || latihan biasanya jam berapa ya
+DIPAKAI | utama | 0.45 | ada yang punya nomor Pak Wawan? mau nanya soal sepatu safety || donor darah biasanya jam berapa ya
+DIPAKAI | utama | 0.49 | parkiran Gedung Panehan penuh mulu tiap pagi, capek muter2 || parkiran penuh dari jam 7
+DIPAKAI | utama | 0.46 | otw beli cilok, ada yg mau nitip? || rapat besok batal ya guys
+DIPAKAI | utama | 0.40 | Terima kasih banyak untuk semua yang sudah membantu membereskan aula kemarin, maaf merepotkan sampai larut malam ya teman-teman. || perhatian untuk seluruh kelas jadwal nugas bareng dilaksanakan pada kamis 17 des 20 00 wib sampai 22 00 wib di lapangan futsal progresif
+DIPAKAI | utama | 0.52 | hujan lg, jemuran gue gimana nasibnya || rujakan di mana sih tempatnya
+TIDAK_TERPAKAI | cadangan | 0.52 | pemaparan topik capstone digelar 14 April 2027 jam 13.45 di ruang teater, moderatornya Pak Anwar || jalan sehat 10 april 2027 jam 7 00 9 00 di google meet cp mas fajar
+TIDAK_TERPAKAI | cadangan | 0.50 | ujian susulan kalkulus hr inii jm 4 soree di R.305 || jangan lupa responsi kalkulus tgl 6 jam 16 00 di taman kampus
+TIDAK_TERPAKAI | cadangan | 0.48 | pelantikan anggota muda insyaallah 20 Maret 2027 di pelataran masjid kampus || info latihan band kamis pukul 13 00 di taman kampus
+TIDAK_TERPAKAI | cadangan | 0.46 | gathering divisi finance ditetapkan 15 Mei 2027, berangkat pukul 06.45 dari lobi kantor, koordinasi dengan Mas Yoga. Bawa baju ganti. || latihan tari 11 mei 2027 pukul 12 00 s d 14 00 di kafe depan kampus bawa alat tulis
+DIPAKAI | cadangan | 0.51 | pameran karya ilustrator lokal dibuka Jumat ini pukul 17.30 di Galeri Braga, gratis tanpa daftar || ges ada bahas desain aplikasi jumat ini pukul 15 30 pic pak rt
+TIDAK_TERPAKAI | cadangan | 0.47 | yg mau ikut camping ceria, brgkat 9 April 2027 jm 2 siang dr rumah Dito || teman teman jangan lupa ada farewell dinner 20 12 2026 jam 2 siang di kantin asrama putra
+TIDAK_TERPAKAI | cadangan | 0.49 | pemilihan ketua RT baru digelar Minggu jam 9 pagi di teras pos kamling, mohon bawa fotokopi KK || belajar bareng tgl 19 jam 9 pagi di lobi gku ya
+TIDAK_TERPAKAI | cadangan | 0.59 | pelantikan ditunda sampai ada kabar dari dekanat || pelatihan excel diundur nanti dikabarin lagi
+TIDAK_TERPAKAI | cadangan | 0.50 | galeri braga yang kemaren itu bagus ga sih menurut kalian || harga ngeprint naik ya sekarang
+TIDAK_TERPAKAI | cadangan | 0.49 | charger gue ketinggalan di ruang teater kayaknya || sharing session di mana sih tempatnya

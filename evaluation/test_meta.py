@@ -1,0 +1,71 @@
+"""Anotasi test.jsonl: {awalan pesan: (kasus, alasan/apa yang diuji)}."""
+META = {
+ "Diberitahukan kepada": ("broadcast", "Pengumuman resmi dengan semua field terisi; nama acara diapit kalimat panjang."),
+ "gaess kuis jarkom": ("typo", "Singkatan bertumpuk, 'setengah 9 pagi', catatan informal."),
+ "sidang proposal": ("parsial", "Hanya nama dan tanggal; field lain harus null (anti-halusinasi)."),
+ "Buat yang ambil": ("broadcast", "Nama muncul setelah pengantar; rentang waktu; PIC lewat 'hubungi'."),
+ "pengumpulan laporan": ("lain", "Tenggat dengan jam; PIC dan lokasi dalam satu frasa."),
+ "praktikum fisdas": ("typo", "Typo pada kata non-nama; tanggal relatif 'mnggu dpn'."),
+ "[UNDANGAN]": ("broadcast", "Undangan formal panjang; tanggal tanpa tahun; catatan berupa kalimat."),
+ "anak divisi humas": ("lain", "Nama acara berupa frasa kegiatan; 'jam 8' bermakna malam dari konteks."),
+ "LDKS angkatan": ("broadcast", "Format tanggal DD-MM-YYYY; peran 'koordinator lapangan' sebagai PIC."),
+ "remindr!!": ("typo", "Typo pada pembuka dan catatan; tanpa lokasi dan PIC."),
+ "Halo panitia": ("broadcast", "Dua nama kegiatan (dies natalis vs technical rehearsal); PIC di akhir."),
+ "boleh dong kita foto": ("ambig_ajakan", "Ajakan dengan jam belum diputuskan: event, waktu_mulai null."),
+ "Rekan-rekan": ("broadcast", "Pengumuman kantor; platform daring yang tidak umum."),
+ "tim QA": ("lain", "Nama acara mengandung nomor versi yang bisa tertukar dengan jam."),
+ "retro sprint": ("lain", "'Jumat besok' dan 'setengah 2' sesudah jumatan."),
+ "Mengingatkan kembali": ("broadcast", "Rentang 's.d.'; label 'PIC:'; catatan berupa perintah."),
+ "jgn lupaa": ("typo", "Typo dan tanggal 'tgl 29' tanpa bulan."),
+ "interview kandidat": ("parsial", "Pendek; platform daring; jam dengan menit."),
+ "OPEN REGISTRATION": ("broadcast", "Gaya promosi huruf besar; kuota sebagai catatan."),
+ "ngoding bareng": ("lain", "Lokasi tanpa kata depan 'di'; catatan santai."),
+ "Teman-teman pegiat": ("broadcast", "Titik kumpul sebagai lokasi; 'Minggu depan'."),
+ "workshop keamanan": ("typo", "Tanggal DD/MM/YYYY bercampur bahasa lisan."),
+ "diskusi film": ("lain", "Lokasi panjang; 'Kamis depan'."),
+ "gas sepedaan": ("ambig_ajakan", "Ajakan dengan pilihan jam: event, waktu_mulai null."),
+ "reuni SMP": ("lain", "Pesan panjang; iuran sebagai catatan."),
+ "mlm ini karaokean": ("parsial", "'jam 9' harus menjadi 21:00 karena 'mlm ini'."),
+ "ultah Sasa": ("lain", "Catatan berupa seruan huruf besar."),
+ "mancing santuy": ("parsial", "'jm 5' pada konteks subuh harus 05:00."),
+ "BESOK JOGING": ("lain", "Seluruh huruf besar; lokasi harus mempertahankan kapital."),
+ "Assalamu'alaikum": ("broadcast", "Pengumuman warga tanpa lokasi dan PIC."),
+ "Bu-ibu": ("lain", "'setengah 7' pagi; PIC tersirat lewat 'kabari'."),
+ "tujuh bulanan": ("lain", "Acara keluarga; 'bada ashar jam 4'."),
+ "ronda gabungan": ("parsial", "'jm 11' malam harus 23:00."),
+ "halal bihalal": ("parsial", "Minimal: nama dan tanggal saja."),
+ "foto kepengurusan jadinya": ("ambig_pertanyaan", "Pasangan 1: pertanyaan tanpa ajakan."),
+ "sepedaan yang diomongin": ("ambig_pertanyaan", "Pasangan 2: pertanyaan status rencana."),
+ "Mohon maaf bapak": ("pembatalan", "Pembatalan formal yang menyebut hari."),
+ "ges bug bash": ("pembatalan", "Pembatalan dengan slang 'gajadi'."),
+ "karaoke mlm ini skip": ("pembatalan", "Pembatalan tanpa kata 'batal'."),
+ "sumpah lokakarya": ("obrolan_lampau", "Cerita lampau panjang yang memuat jam."),
+ "reunian tgl": ("obrolan_lampau", "Lampau dengan tanggal eksplisit."),
+ "tadi pas retro": ("obrolan_lampau", "Lampau yang menyebut nama kegiatan kantor."),
+ "eh skrg jam": ("pertanyaan_umum", "Menyebut jam tanpa kegiatan."),
+ "loket akademik tuh": ("pertanyaan_umum", "Pertanyaan jam buka, bukan undangan."),
+ "ada yang punya nomor": ("pertanyaan_umum", "Menyebut nama orang, bukan jadwal."),
+ "parkiran Gedung": ("lain", "Menyebut lokasi, bukan jadwal."),
+ "otw beli cilok": ("pertanyaan_umum", "Ajakan titip beli, bukan kegiatan terjadwal."),
+ "Terima kasih banyak": ("obrolan_lampau", "Pesan panjang non-event (panjang bukan penanda event)."),
+ "hujan lg": ("lain", "Obrolan biasa."),
+ "pameran karya": ("lain", "Acara publik tanpa PIC (soal cadangan)."),
+}
+
+# Label yang bisa diperdebatkan; mohon diperiksa khusus.
+PERHATIAN = {
+ "pengumpulan laporan": "Jam tenggat saya isi ke waktu_mulai. Data latih tidak punya contoh tenggat berjam.",
+ "retro sprint": "'Jumat besok' menjadi 'Jumat ini' (konvensi train); 'setengah 2' ditafsir 13:30.",
+ "mancing santuy": "'subuh jm 5' menjadi 05:00. Kata 'subuh' tidak ada di data latih.",
+ "tujuh bulanan": "'bada ashar jam 4' menjadi 16:00 dan 'bada ashar' tidak dicatat.",
+ "diskusi film": "Label 'Kamis depan'; data latih mencontohkan 'Sabtu depan'.",
+ "Bu-ibu": "Bu Yanti dianggap PIC karena menjadi tempat konfirmasi.",
+ "gaess kuis jarkom": "'ttp' berarti ruang tetap; tidak dimasukkan ke catatan.",
+ "ronda gabungan": "'titik kumpul' dianggap lokasi.",
+}
+
+
+def lookup(table, text):
+    hits = [v for k, v in table.items() if text.startswith(k)]
+    assert len(hits) <= 1, ("awalan ganda", text)
+    return hits[0] if hits else None

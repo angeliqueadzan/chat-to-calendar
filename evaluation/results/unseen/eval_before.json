@@ -1,0 +1,3227 @@
+{
+  "meta": {
+    "test": "unseen",
+    "test_sha256": "9392c8c3f5df4cb09d283f49747261f3531c614a41e5030073f31ed0919b8dd2",
+    "stage": "before",
+    "backend": "ollama",
+    "model": "jadwal-base",
+    "model_digest": "5f19b87db30e3d0b1ecd7882167c0041b651f9999399f40bdaa5c7e913594ca9",
+    "waktu": "2027-01-02T22:10:06+07:00"
+  },
+  "strict": {
+    "score": {
+      "n": 50,
+      "json_valid": 0.1,
+      "field_accuracy": 0.0925,
+      "exact_match": 0.08,
+      "is_event_accuracy": 0.08,
+      "non_event_accuracy": 0.26666666666666666,
+      "nama_acara_accuracy": 0.0
+    },
+    "salah_per_kolom": {
+      "is_event": 46,
+      "nama_acara": 46,
+      "tanggal": 45,
+      "waktu_mulai": 45,
+      "waktu_selesai": 45,
+      "lokasi": 45,
+      "pic": 45,
+      "catatan": 46
+    },
+    "salah_per_kolom_by_is_event": {
+      "event": {
+        "is_event": 35,
+        "nama_acara": 35,
+        "tanggal": 35,
+        "waktu_mulai": 35,
+        "waktu_selesai": 35,
+        "lokasi": 35,
+        "pic": 35,
+        "catatan": 35
+      },
+      "non_event": {
+        "is_event": 11,
+        "nama_acara": 11,
+        "tanggal": 10,
+        "waktu_mulai": 10,
+        "waktu_selesai": 10,
+        "lokasi": 10,
+        "pic": 10,
+        "catatan": 11
+      }
+    },
+    "breakdown": {
+      "panjang": {
+        "long>=100": {
+          "n": 19,
+          "json_valid": 0.05263157894736842,
+          "field_accuracy": 0.03289473684210526,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": 0.0,
+          "nama_acara_accuracy": 0.0
+        },
+        "medium 50-99": {
+          "n": 26,
+          "json_valid": 0.11538461538461539,
+          "field_accuracy": 0.11538461538461539,
+          "exact_match": 0.11538461538461539,
+          "is_event_accuracy": 0.11538461538461539,
+          "non_event_accuracy": 0.375,
+          "nama_acara_accuracy": 0.0
+        },
+        "short<50": {
+          "n": 5,
+          "json_valid": 0.2,
+          "field_accuracy": 0.2,
+          "exact_match": 0.2,
+          "is_event_accuracy": 0.2,
+          "non_event_accuracy": 0.25,
+          "nama_acara_accuracy": 0.0
+        }
+      },
+      "kasus": {
+        "ambig_ajakan": {
+          "n": 2,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "ambig_pertanyaan": {
+          "n": 2,
+          "json_valid": 0.5,
+          "field_accuracy": 0.5,
+          "exact_match": 0.5,
+          "is_event_accuracy": 0.5,
+          "non_event_accuracy": 0.5,
+          "nama_acara_accuracy": null
+        },
+        "broadcast": {
+          "n": 10,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "lain": {
+          "n": 14,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": 0.0,
+          "nama_acara_accuracy": 0.0
+        },
+        "obrolan_lampau": {
+          "n": 4,
+          "json_valid": 0.25,
+          "field_accuracy": 0.15625,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": 0.0,
+          "nama_acara_accuracy": null
+        },
+        "parsial": {
+          "n": 6,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "pembatalan": {
+          "n": 3,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": 0.0,
+          "nama_acara_accuracy": null
+        },
+        "pertanyaan_umum": {
+          "n": 4,
+          "json_valid": 0.75,
+          "field_accuracy": 0.75,
+          "exact_match": 0.75,
+          "is_event_accuracy": 0.75,
+          "non_event_accuracy": 0.75,
+          "nama_acara_accuracy": null
+        },
+        "typo": {
+          "n": 5,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        }
+      },
+      "ekstrapolasi": {
+        "tidak": {
+          "n": 42,
+          "json_valid": 0.11904761904761904,
+          "field_accuracy": 0.11011904761904762,
+          "exact_match": 0.09523809523809523,
+          "is_event_accuracy": 0.09523809523809523,
+          "non_event_accuracy": 0.26666666666666666,
+          "nama_acara_accuracy": 0.0
+        },
+        "ya": {
+          "n": 8,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        }
+      },
+      "skeleton": {
+        "known_in_train": {
+          "n": 0,
+          "json_valid": null,
+          "field_accuracy": null,
+          "exact_match": null,
+          "is_event_accuracy": null,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": null
+        },
+        "new": {
+          "n": 50,
+          "json_valid": 0.1,
+          "field_accuracy": 0.0925,
+          "exact_match": 0.08,
+          "is_event_accuracy": 0.08,
+          "non_event_accuracy": 0.26666666666666666,
+          "nama_acara_accuracy": 0.0
+        }
+      },
+      "kategori": {
+        "akademik": {
+          "n": 6,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "kantor": {
+          "n": 6,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "keluarga": {
+          "n": 5,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "komunitas": {
+          "n": 6,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "non_event": {
+          "n": 15,
+          "json_valid": 0.3333333333333333,
+          "field_accuracy": 0.30833333333333335,
+          "exact_match": 0.26666666666666666,
+          "is_event_accuracy": 0.26666666666666666,
+          "non_event_accuracy": 0.26666666666666666,
+          "nama_acara_accuracy": null
+        },
+        "organisasi": {
+          "n": 6,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "sosial": {
+          "n": 6,
+          "json_valid": 0.0,
+          "field_accuracy": 0.0,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        }
+      }
+    }
+  },
+  "relaxed": {
+    "score": {
+      "n": 50,
+      "json_valid": 1.0,
+      "field_accuracy": 0.625,
+      "exact_match": 0.08,
+      "is_event_accuracy": 0.78,
+      "non_event_accuracy": 0.8666666666666667,
+      "nama_acara_accuracy": 0.08571428571428572
+    },
+    "salah_per_kolom": {
+      "is_event": 11,
+      "nama_acara": 34,
+      "tanggal": 26,
+      "waktu_mulai": 15,
+      "waktu_selesai": 12,
+      "lokasi": 16,
+      "pic": 12,
+      "catatan": 24
+    },
+    "salah_per_kolom_by_is_event": {
+      "event": {
+        "is_event": 9,
+        "nama_acara": 32,
+        "tanggal": 25,
+        "waktu_mulai": 12,
+        "waktu_selesai": 11,
+        "lokasi": 15,
+        "pic": 12,
+        "catatan": 16
+      },
+      "non_event": {
+        "is_event": 2,
+        "nama_acara": 2,
+        "tanggal": 1,
+        "waktu_mulai": 3,
+        "waktu_selesai": 1,
+        "lokasi": 1,
+        "pic": 0,
+        "catatan": 8
+      }
+    },
+    "breakdown": {
+      "panjang": {
+        "long>=100": {
+          "n": 19,
+          "json_valid": 1.0,
+          "field_accuracy": 0.6118421052631579,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.7894736842105263,
+          "non_event_accuracy": 0.6666666666666666,
+          "nama_acara_accuracy": 0.125
+        },
+        "medium 50-99": {
+          "n": 26,
+          "json_valid": 1.0,
+          "field_accuracy": 0.5961538461538461,
+          "exact_match": 0.11538461538461539,
+          "is_event_accuracy": 0.7692307692307693,
+          "non_event_accuracy": 0.875,
+          "nama_acara_accuracy": 0.05555555555555555
+        },
+        "short<50": {
+          "n": 5,
+          "json_valid": 1.0,
+          "field_accuracy": 0.825,
+          "exact_match": 0.2,
+          "is_event_accuracy": 0.8,
+          "non_event_accuracy": 1.0,
+          "nama_acara_accuracy": 0.0
+        }
+      },
+      "kasus": {
+        "ambig_ajakan": {
+          "n": 2,
+          "json_valid": 1.0,
+          "field_accuracy": 0.5,
+          "exact_match": 0.0,
+          "is_event_accuracy": 1.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "ambig_pertanyaan": {
+          "n": 2,
+          "json_valid": 1.0,
+          "field_accuracy": 0.9375,
+          "exact_match": 0.5,
+          "is_event_accuracy": 1.0,
+          "non_event_accuracy": 1.0,
+          "nama_acara_accuracy": null
+        },
+        "broadcast": {
+          "n": 10,
+          "json_valid": 1.0,
+          "field_accuracy": 0.65,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.8,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.1
+        },
+        "lain": {
+          "n": 14,
+          "json_valid": 1.0,
+          "field_accuracy": 0.5178571428571429,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.8571428571428571,
+          "non_event_accuracy": 1.0,
+          "nama_acara_accuracy": 0.08333333333333333
+        },
+        "obrolan_lampau": {
+          "n": 4,
+          "json_valid": 1.0,
+          "field_accuracy": 0.71875,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.5,
+          "non_event_accuracy": 0.5,
+          "nama_acara_accuracy": null
+        },
+        "parsial": {
+          "n": 6,
+          "json_valid": 1.0,
+          "field_accuracy": 0.5208333333333334,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.6666666666666666,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.16666666666666666
+        },
+        "pembatalan": {
+          "n": 3,
+          "json_valid": 1.0,
+          "field_accuracy": 0.875,
+          "exact_match": 0.0,
+          "is_event_accuracy": 1.0,
+          "non_event_accuracy": 1.0,
+          "nama_acara_accuracy": null
+        },
+        "pertanyaan_umum": {
+          "n": 4,
+          "json_valid": 1.0,
+          "field_accuracy": 0.9375,
+          "exact_match": 0.75,
+          "is_event_accuracy": 1.0,
+          "non_event_accuracy": 1.0,
+          "nama_acara_accuracy": null
+        },
+        "typo": {
+          "n": 5,
+          "json_valid": 1.0,
+          "field_accuracy": 0.45,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.4,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        }
+      },
+      "ekstrapolasi": {
+        "tidak": {
+          "n": 42,
+          "json_valid": 1.0,
+          "field_accuracy": 0.6607142857142857,
+          "exact_match": 0.09523809523809523,
+          "is_event_accuracy": 0.8095238095238095,
+          "non_event_accuracy": 0.8666666666666667,
+          "nama_acara_accuracy": 0.1111111111111111
+        },
+        "ya": {
+          "n": 8,
+          "json_valid": 1.0,
+          "field_accuracy": 0.4375,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.625,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        }
+      },
+      "skeleton": {
+        "known_in_train": {
+          "n": 0,
+          "json_valid": null,
+          "field_accuracy": null,
+          "exact_match": null,
+          "is_event_accuracy": null,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": null
+        },
+        "new": {
+          "n": 50,
+          "json_valid": 1.0,
+          "field_accuracy": 0.625,
+          "exact_match": 0.08,
+          "is_event_accuracy": 0.78,
+          "non_event_accuracy": 0.8666666666666667,
+          "nama_acara_accuracy": 0.08571428571428572
+        }
+      },
+      "kategori": {
+        "akademik": {
+          "n": 6,
+          "json_valid": 1.0,
+          "field_accuracy": 0.5416666666666666,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.6666666666666666,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "kantor": {
+          "n": 6,
+          "json_valid": 1.0,
+          "field_accuracy": 0.6041666666666666,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.8333333333333334,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.3333333333333333
+        },
+        "keluarga": {
+          "n": 5,
+          "json_valid": 1.0,
+          "field_accuracy": 0.575,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.4,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "komunitas": {
+          "n": 6,
+          "json_valid": 1.0,
+          "field_accuracy": 0.5208333333333334,
+          "exact_match": 0.0,
+          "is_event_accuracy": 1.0,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "non_event": {
+          "n": 15,
+          "json_valid": 1.0,
+          "field_accuracy": 0.85,
+          "exact_match": 0.26666666666666666,
+          "is_event_accuracy": 0.8666666666666667,
+          "non_event_accuracy": 0.8666666666666667,
+          "nama_acara_accuracy": null
+        },
+        "organisasi": {
+          "n": 6,
+          "json_valid": 1.0,
+          "field_accuracy": 0.5,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.6666666666666666,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.0
+        },
+        "sosial": {
+          "n": 6,
+          "json_valid": 1.0,
+          "field_accuracy": 0.4375,
+          "exact_match": 0.0,
+          "is_event_accuracy": 0.8333333333333334,
+          "non_event_accuracy": null,
+          "nama_acara_accuracy": 0.16666666666666666
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "no": 1,
+      "input": "Diberitahukan kepada mahasiswa kelas IF-46-05, kuliah tamu keamanan siber akan digelar 8 Maret 2027 pukul 09.00-11.30 di Gedung Panehan. Narahubung Bu Sari. Mohon kenakan kemeja berkerah.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kuliah tamu keamanan siber",
+        "tanggal": "2027-03-08",
+        "waktu_mulai": "09:00",
+        "waktu_selesai": "11:30",
+        "lokasi": "Gedung Panehan",
+        "pic": "Bu Sari",
+        "catatan": "Mohon kenakan kemeja berkerah"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "akademik"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Kuliah Tamu Keamanan Sistem Informasi\",\n  \"tanggal\": \"2027-03-08\",\n  \"waktu_mulai\": \"09:00\",\n  \"waktu_selesai\": \"11:30\",\n  \"lokasi\": \"Gedung Panehan\",\n  \"pic\": \"Bu Sari\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 2,
+      "input": "gaess kuis jarkom jd bsk jm setengah 9 pagi yaa, ruangnya ttp KU1.02.07, siapin kalkulator",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kuis jarkom",
+        "tanggal": "Besok",
+        "waktu_mulai": "08:30",
+        "waktu_selesai": null,
+        "lokasi": "KU1.02.07",
+        "pic": null,
+        "catatan": "siapin kalkulator"
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "typo",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "akademik"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": \"07:30:00\",\n  \"waktu_selesai\": \"08:30:00\",\n  \"lokasi\": \"KU1.02.07\",\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 3,
+      "input": "sidang proposal gelombang dua jatuh pada 22 April 2027",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Sidang proposal gelombang dua",
+        "tanggal": "2027-04-22",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "parsial",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "akademik"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Sidang Proposal Gelombang Dua\",\n  \"tanggal\": \"2027-04-22\",\n  \"waktu_mulai\": \"14:00\",\n  \"waktu_selesai\": \"16:00\",\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 4,
+      "input": "Buat yang ambil matkul statistika: tutorial tambahan diadakan Kamis ini mulai 15.45 sampai 17.15, tempatnya selasar perpustakaan, hubungi Kak Wulan.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Tutorial tambahan",
+        "tanggal": "Kamis ini",
+        "waktu_mulai": "15:45",
+        "waktu_selesai": "17:15",
+        "lokasi": "selasar perpustakaan",
+        "pic": "Kak Wulan",
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "akademik"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Tutorial tambahan di Matematika\",\n  \"tanggal\": \"2023-04-15\",\n  \"waktu_mulai\": \"15:45\",\n  \"waktu_selesai\": \"17:15\",\n  \"lokasi\": \"Selasar Perpustakaan\",\n  \"pic\": \"Kak Wulan\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 5,
+      "input": "pengumpulan laporan magang paling lambat 30 April 2027 pukul 16.00, serahkan ke Pak Yusuf di loket akademik",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Pengumpulan laporan magang",
+        "tanggal": "2027-04-30",
+        "waktu_mulai": "16:00",
+        "waktu_selesai": null,
+        "lokasi": "loket akademik",
+        "pic": "Pak Yusuf",
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "lain",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "akademik"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": \"2027-04-30\",\n  \"waktu_mulai\": \"16:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": \"Pak Yusuf\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 6,
+      "input": "praktikum fisdas mnggu dpn dii lab optik yaaw, mulainya jm 1 siang",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Praktikum fisdas",
+        "tanggal": "Minggu depan",
+        "waktu_mulai": "13:00",
+        "waktu_selesai": null,
+        "lokasi": "lab optik",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "typo",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "akademik"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Praktikum FISDAS\",\n  \"tanggal\": \"2023-10-05\",\n  \"waktu_mulai\": \"13:00\",\n  \"waktu_selesai\": \"15:00\",\n  \"lokasi\": \"Lab Optik\",\n  \"pic\": \"Dr. Indra Sutanto\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 7,
+      "input": "[UNDANGAN] Seluruh pengurus diharapkan hadir pada sidang pleno tengah periode, Sabtu, 13 Februari, pukul 08.00 sampai 12.00, bertempat di Aula Fakultas Ekonomi. Wajib memakai jas almamater.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Sidang pleno tengah periode",
+        "tanggal": "Sabtu, 13 Februari",
+        "waktu_mulai": "08:00",
+        "waktu_selesai": "12:00",
+        "lokasi": "Aula Fakultas Ekonomi",
+        "pic": null,
+        "catatan": "Wajib memakai jas almamater"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "organisasi"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Sidang Pleno Tengah Periode\",\n  \"tanggal\": \"2023-02-13\",\n  \"waktu_mulai\": \"08:00\",\n  \"waktu_selesai\": \"12:00\",\n  \"lokasi\": \"Aula Fakultas Ekonomi\",\n  \"pic\": \"Pengurus\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 8,
+      "input": "anak divisi humas, nanti malam ini kumpul bahas sponsorship jam 8 ya, di basecamp UKM, yg telat traktir gorengan",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Kumpul bahas sponsorship",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "20:00",
+        "waktu_selesai": null,
+        "lokasi": "basecamp UKM",
+        "pic": null,
+        "catatan": "yg telat traktir gorengan"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "organisasi"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Kumpul Bahasa Sponsorship\",\n  \"tanggal\": \"2023-10-01\",\n  \"waktu_mulai\": \"20:00\",\n  \"waktu_selesai\": \"21:00\",\n  \"lokasi\": \"Basecamp UKM\",\n  \"pic\": \"Anak Divisi Humas\",\n  \"catatan\": \"Telat traktir gorengan\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 9,
+      "input": "LDKS angkatan baru fix 17-04-2027 di Bumi Perkemahan Ranca Upas, koordinator lapangan: Bang Fikri, bawa jaket tebal dan obat pribadi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "LDKS angkatan baru",
+        "tanggal": "2027-04-17",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Bumi Perkemahan Ranca Upas",
+        "pic": "Bang Fikri",
+        "catatan": "bawa jaket tebal dan obat pribadi"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "organisasi"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": \"2027-04-17\",\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Bumi Perkemahan Ranca Upas\",\n  \"pic\": \"Bang Fikri\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 10,
+      "input": "remindr!! upgrading pengurus lusa jm 10 pagi, dresscod batik",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Upgrading pengurus",
+        "tanggal": "Lusa",
+        "waktu_mulai": "10:00",
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": "dresscod batik"
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "typo",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "organisasi"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": \"10:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 11,
+      "input": "Halo panitia dies natalis, technical rehearsal kita jadwalkan hari Rabu pukul 18.30-21.00 di panggung utama lapangan tengah. Kabari Teh Laras kalau berhalangan.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Technical rehearsal",
+        "tanggal": "Rabu",
+        "waktu_mulai": "18:30",
+        "waktu_selesai": "21:00",
+        "lokasi": "panggung utama lapangan tengah",
+        "pic": "Teh Laras",
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "organisasi"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Technical Rehearsal\",\n  \"tanggal\": \"2023-10-05\",\n  \"waktu_mulai\": \"18:30\",\n  \"waktu_selesai\": \"21:00\",\n  \"lokasi\": \"Panggung Utama Lapangan Tengah\",\n  \"pic\": \"Teh Laras\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 12,
+      "input": "boleh dong kita foto kepengurusan Jumat ini di tangga rektorat, enaknya jam 3 apa jam 4 nih?",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Foto kepengurusan",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "tangga rektorat",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "ambig_ajakan",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "organisasi"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Foto kepengurusan Jumat di tangga rektorat\",\n  \"tanggal\": null,\n  \"waktu_mulai\": \"03:00\",\n  \"waktu_selesai\": \"04:00\",\n  \"lokasi\": \"tangga rektorat\",\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 13,
+      "input": "Rekan-rekan, sosialisasi kebijakan cuti terbaru dilaksanakan 3 Februari 2027 jam 10.00 secara daring lewat Zoho Meeting. Pertanyaan bisa diajukan ke Mbak Ratih dari HR.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Sosialisasi kebijakan cuti terbaru",
+        "tanggal": "2027-02-03",
+        "waktu_mulai": "10:00",
+        "waktu_selesai": null,
+        "lokasi": "Zoho Meeting",
+        "pic": "Mbak Ratih",
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "kantor"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Sosialisasi kebijakan cuti terbaru\",\n  \"tanggal\": \"2027-02-03\",\n  \"waktu_mulai\": \"10:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": \"Mbak Ratih dari HR\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": false,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 14,
+      "input": "tim QA, bug bash rilis 3.2 besok 14.00-16.30 di ruang Merapi, bawa device testing masing2",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Bug bash rilis 3.2",
+        "tanggal": "Besok",
+        "waktu_mulai": "14:00",
+        "waktu_selesai": "16:30",
+        "lokasi": "ruang Merapi",
+        "pic": null,
+        "catatan": "bawa device testing masing2"
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "kantor"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Bug Bash Rilis 3.2\",\n  \"tanggal\": \"2023-10-14\",\n  \"waktu_mulai\": \"16:00\",\n  \"waktu_selesai\": \"16:30\",\n  \"lokasi\": \"ruang Merapi\",\n  \"pic\": \"Tim QA\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 15,
+      "input": "retro sprint diadain Jumat besok abis jumatan jam setengah 2 di pantry lt 2",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Retro sprint",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": "13:30",
+        "waktu_selesai": null,
+        "lokasi": "pantry lt 2",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "lain",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "kantor"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Retro Sprint\",\n  \"tanggal\": \"2023-10-05\",\n  \"waktu_mulai\": \"14:30\",\n  \"waktu_selesai\": \"16:00\",\n  \"lokasi\": \"Pantry LT 2\",\n  \"pic\": \"John Doe\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 16,
+      "input": "Mengingatkan kembali bahwa pelatihan K3 untuk seluruh staf gudang berlangsung pada 24 Maret 2027, pukul 07.30 s.d. 12.00 WIB di Hanggar Logistik. PIC: Pak Wawan. Gunakan sepatu safety.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Pelatihan K3",
+        "tanggal": "2027-03-24",
+        "waktu_mulai": "07:30",
+        "waktu_selesai": "12:00",
+        "lokasi": "Hanggar Logistik",
+        "pic": "Pak Wawan",
+        "catatan": "Gunakan sepatu safety"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "kantor"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Pelatihan K3 untuk Staf Gudang\",\n  \"tanggal\": \"2027-03-24\",\n  \"waktu_mulai\": \"07:30\",\n  \"waktu_selesai\": \"12:00\",\n  \"lokasi\": \"Hanggar Logistik\",\n  \"pic\": \"Pak Wawan\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 17,
+      "input": "jgn lupaa stok opname akhir bulan, tgl 29 mulaii jm 8 pagi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Stok opname akhir bulan",
+        "tanggal": "Tanggal 29",
+        "waktu_mulai": "08:00",
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "typo",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "kantor"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": \"2023-12-29\",\n  \"waktu_mulai\": \"08:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 18,
+      "input": "interview kandidat backend dijadwalkan Selasa jam 11.15 via Jitsi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Interview kandidat backend",
+        "tanggal": "Selasa",
+        "waktu_mulai": "11:15",
+        "waktu_selesai": null,
+        "lokasi": "Jitsi",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "parsial",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "kantor"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Interview kandidat backend\",\n  \"tanggal\": \"2023-04-01\",\n  \"waktu_mulai\": \"11:15\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Jitsi\",\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 19,
+      "input": "OPEN REGISTRATION! Lokakarya menulis ilmiah bersama komunitas Pena Muda, 6 Maret 2027, 13.00-16.00, di Perpustakaan Kota Bandung. Peserta terbatas 40 orang. CP: Kak Bimo",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Lokakarya menulis ilmiah",
+        "tanggal": "2027-03-06",
+        "waktu_mulai": "13:00",
+        "waktu_selesai": "16:00",
+        "lokasi": "Perpustakaan Kota Bandung",
+        "pic": "Kak Bimo",
+        "catatan": "Peserta terbatas 40 orang"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "komunitas"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Lokakarya menulis ilmiah bersama komunitas Pena Muda\",\n  \"tanggal\": \"2027-03-06\",\n  \"waktu_mulai\": \"13:00\",\n  \"waktu_selesai\": \"16:00\",\n  \"lokasi\": \"Perpustakaan Kota Bandung\",\n  \"pic\": \"Kak Bimo\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 20,
+      "input": "ngoding bareng komunitas Rust pekan ini: Sabtu jam 10 pagi, Kedai Dua Lantai Dipatiukur, colokan rebutan jd dateng awal",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Ngoding bareng komunitas Rust",
+        "tanggal": "Sabtu",
+        "waktu_mulai": "10:00",
+        "waktu_selesai": null,
+        "lokasi": "Kedai Dua Lantai Dipatiukur",
+        "pic": null,
+        "catatan": "colokan rebutan jd dateng awal"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "komunitas"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"ngoding bareng komunitas Rust\",\n  \"tanggal\": \"2023-10-05\",\n  \"waktu_mulai\": \"10:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Kedai Dua Lantai\",\n  \"pic\": \"Dipatiukur\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 21,
+      "input": "Teman-teman pegiat fotografi, hunting foto kota tua kita agendakan Minggu depan, kumpul pukul 06.15 di halte Alun-Alun. Hubungi Mas Gilang bila ingin menumpang.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Hunting foto kota tua",
+        "tanggal": "Minggu depan",
+        "waktu_mulai": "06:15",
+        "waktu_selesai": null,
+        "lokasi": "halte Alun-Alun",
+        "pic": "Mas Gilang",
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "komunitas"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Hunting Foto Kota Tua\",\n  \"tanggal\": \"2023-10-05\",\n  \"waktu_mulai\": \"06:15\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Halte Alun-Alun\",\n  \"pic\": \"Mas Gilang\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 22,
+      "input": "workshop keamanan data 19/03/2027 jm 3 sore onlen di Webex yaak",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Workshop keamanan data",
+        "tanggal": "2027-03-19",
+        "waktu_mulai": "15:00",
+        "waktu_selesai": null,
+        "lokasi": "Webex",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "typo",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "komunitas"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Workshop Keamanan Data\",\n  \"tanggal\": \"2027-03-19\",\n  \"waktu_mulai\": \"15:00\",\n  \"waktu_selesai\": \"17:00\",\n  \"lokasi\": \"Webex\",\n  \"pic\": \"yaak\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": false,
+          "lokasi": true,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 23,
+      "input": "diskusi film dokumenter bareng Sineas Kampus, Kamis depan jam 7 malam di bioskop mini Gedung Serbaguna",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Diskusi film dokumenter",
+        "tanggal": "Kamis depan",
+        "waktu_mulai": "19:00",
+        "waktu_selesai": null,
+        "lokasi": "bioskop mini Gedung Serbaguna",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "lain",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "komunitas"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Diskusi Film Dokumenter Bareng Sineas Kampus\",\n  \"tanggal\": \"2023-12-31\",\n  \"waktu_mulai\": \"20:00\",\n  \"waktu_selesai\": \"22:00\",\n  \"lokasi\": \"Bioskop Mini Gedung Serbaguna\",\n  \"pic\": \"Sineas Kampus\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 24,
+      "input": "gas sepedaan Minggu di Tegallega yuk, mau start jam 6 atau jam 7 terserah suara terbanyak",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Sepedaan",
+        "tanggal": "Minggu",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": "Tegallega",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "ambig_ajakan",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "sosial"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Gas Sepeda\",\n  \"tanggal\": null,\n  \"waktu_mulai\": \"06:00\",\n  \"waktu_selesai\": \"07:00\",\n  \"lokasi\": \"Tegallega\",\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 25,
+      "input": "reuni SMP kita jadinya 10 April 2027 jam 11 siang di Saung Bambu Lembang ya, iuran 75rb bayar di lokasi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Reuni SMP",
+        "tanggal": "2027-04-10",
+        "waktu_mulai": "11:00",
+        "waktu_selesai": null,
+        "lokasi": "Saung Bambu Lembang",
+        "pic": null,
+        "catatan": "iuran 75rb bayar di lokasi"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "sosial"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Reuni SMP\",\n  \"tanggal\": \"2027-04-10\",\n  \"waktu_mulai\": \"13:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Saung Bambu Lembang\",\n  \"pic\": null,\n  \"catatan\": \"Iuran: 75rb\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": false,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 26,
+      "input": "mlm ini karaokean di NAV Dago jam 9, gue udah booking",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Karaokean",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "21:00",
+        "waktu_selesai": null,
+        "lokasi": "NAV Dago",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "parsial",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "sosial"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Karaoke\",\n  \"tanggal\": \"2023-10-05\",\n  \"waktu_mulai\": \"09:00\",\n  \"waktu_selesai\": \"11:00\",\n  \"lokasi\": \"Nav Dago\",\n  \"pic\": \"Gue\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 27,
+      "input": "ultah Sasa kita rayain diem2 Sabtu depan jam 7 malem di rooftop kosan Melati, JANGAN BOCOR",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Ultah Sasa",
+        "tanggal": "Sabtu depan",
+        "waktu_mulai": "19:00",
+        "waktu_selesai": null,
+        "lokasi": "rooftop kosan Melati",
+        "pic": null,
+        "catatan": "JANGAN BOCOR"
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "sosial"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"ultah Sasa\",\n  \"tanggal\": \"2023-04-15\",\n  \"waktu_mulai\": \"19:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"rooftop kosan Melati\",\n  \"pic\": \"Sasa\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 28,
+      "input": "mancing santuy tgl 16 subuh, ngumpul jm 5 di pom bensin Cileunyi",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Mancing santuy",
+        "tanggal": "Tanggal 16",
+        "waktu_mulai": "05:00",
+        "waktu_selesai": null,
+        "lokasi": "pom bensin Cileunyi",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "parsial",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "sosial"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"mancing santuy\",\n  \"tanggal\": \"2023-04-16\",\n  \"waktu_mulai\": \"05:00\",\n  \"waktu_selesai\": \"07:00\",\n  \"lokasi\": \"Pom bensin Cileunyi\",\n  \"pic\": \"Santuy Mancing\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 29,
+      "input": "BESOK JOGING SORE JM 4 DI TAMAN LANSIA, BAWA MINUM SENDIRI",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Joging sore",
+        "tanggal": "Besok",
+        "waktu_mulai": "16:00",
+        "waktu_selesai": null,
+        "lokasi": "TAMAN LANSIA",
+        "pic": null,
+        "catatan": "BAWA MINUM SENDIRI"
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "sosial"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 30,
+      "input": "Assalamu'alaikum bapak/ibu warga RW 09, fogging nyamuk DBD akan dilakukan petugas puskesmas pada Senin, 8 Februari mulai pukul 07.00. Mohon tutup makanan dan amankan hewan peliharaan.",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Fogging nyamuk DBD",
+        "tanggal": "Senin, 8 Februari",
+        "waktu_mulai": "07:00",
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": "Mohon tutup makanan dan amankan hewan peliharaan"
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "broadcast",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "keluarga"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": \"2023-02-08\",\n  \"waktu_mulai\": \"07:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": \"Mohon tutup makanan dan amankan hewan peliharaan.\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 31,
+      "input": "Bu-ibu, senam lansia dimulai lagi Rabu pagi jam setengah 7 di halaman posko, yg mau ikut kabari Bu Yanti",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Senam lansia",
+        "tanggal": "Rabu",
+        "waktu_mulai": "06:30",
+        "waktu_selesai": null,
+        "lokasi": "halaman posko",
+        "pic": "Bu Yanti",
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "lain",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "keluarga"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Senam Lansia\",\n  \"tanggal\": \"2023-04-05\",\n  \"waktu_mulai\": \"07:30\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Halaman Posko\",\n  \"pic\": \"Bu Yanti\",\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 32,
+      "input": "tujuh bulanan Mbak Rina insyaallah 27 Maret 2027 bada ashar jam 4 di kediaman Ibu Marni",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Tujuh bulanan Mbak Rina",
+        "tanggal": "2027-03-27",
+        "waktu_mulai": "16:00",
+        "waktu_selesai": null,
+        "lokasi": "kediaman Ibu Marni",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "lain",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "keluarga"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Tujuh Bulanan\",\n  \"tanggal\": \"2027-03-27\",\n  \"waktu_mulai\": \"16:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"kediaman Ibu Marni\",\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 33,
+      "input": "ronda gabungan mlm ini jm 11, titik kumpul gardu portal timur",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Ronda gabungan",
+        "tanggal": "Hari ini",
+        "waktu_mulai": "23:00",
+        "waktu_selesai": null,
+        "lokasi": "gardu portal timur",
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "parsial",
+        "ekstrapolasi": "ya",
+        "skeleton": "new",
+        "kategori": "keluarga"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Gardu Portal Timur\",\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 34,
+      "input": "halal bihalal trah Wiryo tgl 2",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Halal bihalal trah Wiryo",
+        "tanggal": "Tanggal 2",
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "short<50",
+        "kasus": "parsial",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "keluarga"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": \"2023-02-02\",\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 35,
+      "input": "foto kepengurusan jadinya kapan? kalian maunya jam 3 apa jam 4 sih sebenernya",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "ambig_pertanyaan",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": \"03:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": false,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 36,
+      "input": "sepedaan yang diomongin itu jadi ga sih? dari tadi ga ada yg jawab",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "ambig_pertanyaan",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": false, \"nama_acara\": null, \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": null, \"pic\": null, \"catatan\": null}",
+      "strict": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      }
+    },
+    {
+      "no": 37,
+      "input": "Mohon maaf bapak ibu, fogging hari Senin ditiadakan dulu karena petugas puskesmas berhalangan. Jadwal pengganti menyusul.",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "pembatalan",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": \"Fogging hari Senin ditiadakan dulu karena petugas puskesmas berhalangan. Jadwal pengganti menyusul.\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 38,
+      "input": "ges bug bash besok gajadi ya, server staging lg down",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "pembatalan",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": \"ges bug bash besok gajadi ya, server staging lg down\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 39,
+      "input": "karaoke mlm ini skip dulu deh, dompet gue menipis",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "short<50",
+        "kasus": "pembatalan",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": false, \"nama_acara\": null, \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": null, \"pic\": null, \"catatan\": \"Dompet gue menipis\"}",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "non-event dengan field non-null"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 40,
+      "input": "sumpah lokakarya sabtu kemarin daging semua materinya, pematerinya asik, sayang gue baru dateng jam 2 jadi ketinggalan sesi awal",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "obrolan_lampau",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": \"Sumpah Lokakarya kemarin daging semua materinya, pematerinya asik, sayang gue baru dateng jam 2 jadi ketinggalan sesi awal\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 41,
+      "input": "reunian tgl 10 taun lalu pecah bgt sih, masih kebayang",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "obrolan_lampau",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Reunian\",\n  \"tanggal\": \"2023-10-10\",\n  \"waktu_mulai\": \"16:00\",\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 42,
+      "input": "tadi pas retro gue ketiduran 15 menit, ada yg nyadar ga",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "obrolan_lampau",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": null,\n  \"waktu_selesai\": null,\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": \"tadi pas retro gue ketiduran 15 menit, ada yg nyadar ga\"\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 43,
+      "input": "eh skrg jam berapa ya, jam hp gue ngaco nunjukin jam 3",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "pertanyaan_umum",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": false, \"nama_acara\": null, \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": null, \"pic\": null, \"catatan\": null}",
+      "strict": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      }
+    },
+    {
+      "no": 44,
+      "input": "loket akademik tuh bukanya jam 8 apa jam 9 sih?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "short<50",
+        "kasus": "pertanyaan_umum",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "```json\n{\n  \"is_event\": false,\n  \"nama_acara\": null,\n  \"tanggal\": null,\n  \"waktu_mulai\": \"08:00\",\n  \"waktu_selesai\": \"09:00\",\n  \"lokasi\": null,\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 45,
+      "input": "ada yang punya nomor Pak Wawan? mau nanya soal sepatu safety",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "pertanyaan_umum",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": false, \"nama_acara\": null, \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": null, \"pic\": null, \"catatan\": null}",
+      "strict": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      }
+    },
+    {
+      "no": 46,
+      "input": "parkiran Gedung Panehan penuh mulu tiap pagi, capek muter2",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": false, \"nama_acara\": null, \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": \"Gedung Panehan\", \"pic\": null, \"catatan\": \"Parkiran Gedung Panehan penuh mulu tiap pagi, capek muter2\"}",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "non-event dengan field non-null"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": false,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 47,
+      "input": "otw beli cilok, ada yg mau nitip?",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "short<50",
+        "kasus": "pertanyaan_umum",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": false, \"nama_acara\": null, \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": null, \"pic\": null, \"catatan\": null}",
+      "strict": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": true
+        },
+        "exact": true
+      }
+    },
+    {
+      "no": 48,
+      "input": "Terima kasih banyak untuk semua yang sudah membantu membereskan aula kemarin, maaf merepotkan sampai larut malam ya teman-teman.",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "long>=100",
+        "kasus": "obrolan_lampau",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": true, \"nama_acara\": \"Membereskan Aula\", \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": null, \"pic\": null, \"catatan\": \"Terima kasih banyak untuk semua yang sudah membantu membereskan aula kemarin, maaf merepotkan sampai larut malam ya teman-teman.\"}",
+      "strict": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 49,
+      "input": "hujan lg, jemuran gue gimana nasibnya",
+      "gold": {
+        "is_event": false,
+        "nama_acara": null,
+        "tanggal": null,
+        "waktu_mulai": null,
+        "waktu_selesai": null,
+        "lokasi": null,
+        "pic": null,
+        "catatan": null
+      },
+      "buckets": {
+        "panjang": "short<50",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "non_event"
+      },
+      "output": "{\"is_event\": false, \"nama_acara\": null, \"tanggal\": null, \"waktu_mulai\": null, \"waktu_selesai\": null, \"lokasi\": null, \"pic\": null, \"catatan\": \"Hujan, jemuran gue nggak ada nasibnya.\"}",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "non-event dengan field non-null"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": true,
+          "tanggal": true,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    },
+    {
+      "no": 50,
+      "input": "pameran karya ilustrator lokal dibuka Jumat ini pukul 17.30 di Galeri Braga, gratis tanpa daftar",
+      "gold": {
+        "is_event": true,
+        "nama_acara": "Pameran karya ilustrator lokal",
+        "tanggal": "Jumat ini",
+        "waktu_mulai": "17:30",
+        "waktu_selesai": null,
+        "lokasi": "Galeri Braga",
+        "pic": null,
+        "catatan": "gratis tanpa daftar"
+      },
+      "buckets": {
+        "panjang": "medium 50-99",
+        "kasus": "lain",
+        "ekstrapolasi": "tidak",
+        "skeleton": "new",
+        "kategori": "komunitas"
+      },
+      "output": "```json\n{\n  \"is_event\": true,\n  \"nama_acara\": \"Pameran Karya Ilustrator Lokal\",\n  \"tanggal\": \"2023-04-01\",\n  \"waktu_mulai\": \"17:30\",\n  \"waktu_selesai\": null,\n  \"lokasi\": \"Galeri Braga\",\n  \"pic\": null,\n  \"catatan\": null\n}\n```",
+      "strict": {
+        "valid": false,
+        "alasan_ditolak": [
+          "code fence"
+        ],
+        "benar": {
+          "is_event": false,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": false,
+          "waktu_selesai": false,
+          "lokasi": false,
+          "pic": false,
+          "catatan": false
+        },
+        "exact": false
+      },
+      "relaxed": {
+        "valid": true,
+        "alasan_ditolak": [],
+        "benar": {
+          "is_event": true,
+          "nama_acara": false,
+          "tanggal": false,
+          "waktu_mulai": true,
+          "waktu_selesai": true,
+          "lokasi": true,
+          "pic": true,
+          "catatan": false
+        },
+        "exact": false
+      }
+    }
+  ]
+}
