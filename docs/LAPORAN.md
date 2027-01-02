@@ -2,6 +2,8 @@
 
 **Laporan Tutorial, Kelompok 2**
 
+Repositori Git: <https://github.com/angeliqueadzan/chat-to-calendar>
+
 | Anggota | Nama | NIM | Peran |
 |---|---|---|---|
 | 1 | Angelique Adzan | 103012300109 | Data Engineer |
@@ -680,6 +682,8 @@ Semua perintah dijalankan dari *root* repositori kecuali disebutkan lain.
 - Akun Google untuk Colab (GPU T4).
 
 ```bash
+git clone https://github.com/angeliqueadzan/chat-to-calendar.git
+cd chat-to-calendar
 pip install -r deployment/requirements.txt   # gradio, ollama
 pip install matplotlib                       # untuk EDA
 ```
