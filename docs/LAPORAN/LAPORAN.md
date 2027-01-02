@@ -286,7 +286,7 @@ Kode notebook menetapkan *batch* 4 dengan akumulasi gradien 2. Fitur *packing* U
 | Model | Sumber | Keterangan |
 |---|---|---|
 | `jadwal-base` | `qwen2.5:1.5b` (Q4_K_M, 986 MB) melalui `Modelfile.base` | Sebelum *fine-tuning* |
-| `jadwal-ft` | File GGUF hasil *fine-tuning* melalui `Modelfile` | Sesudah *fine-tuning* (terblokir, lihat 8.4) |
+| `jadwal-ft` | File GGUF hasil *fine-tuning* melalui `Modelfile` | Sesudah *fine-tuning* (file untuk benchmark korup, lihat 8.4) |
 
 | Pengaturan | `Modelfile.base` | `Modelfile` |
 |---|---|---|
@@ -299,7 +299,39 @@ Kode notebook menetapkan *batch* 4 dengan akumulasi gradien 2. Fitur *packing* U
 
 ### 6.2 Antarmuka Gradio
 
-`deployment/app.py` mengirim satu pesan ke `jadwal-base` dan `jadwal-ft`, lalu menampilkan kedua output berdampingan. Output yang bisa di-*parse* dirapikan, sedangkan yang tidak ditampilkan apa adanya. Tangkapan layar antarmuka: (data tidak tersedia).
+`deployment/app.py` mengirim satu pesan ke `jadwal-base` dan `jadwal-ft`, lalu menampilkan kedua output berdampingan. Output yang bisa di-*parse* dirapikan, sedangkan yang tidak ditampilkan apa adanya.
+
+Tangkapan layar berikut adalah demonstrasi kualitatif, **bukan bagian dari benchmark**. Pada setiap gambar, panel kiri adalah model dasar dan panel kanan model *fine-tuned*. Versi pelatihan ulang dan file GGUF yang dipakai tidak tercatat pada tangkapan layar, sehingga status evaluasi After pada Bagian 8.4 tidak berubah.
+
+#### 6.2.1 Model Fine-Tuned Versi 1
+
+![Versi 1: seminar AI](screenshots/v1_seminar_ai.jpeg)
+
+*Gambar: pada versi 1, "seminar AI" berubah menjadi "Webinar Pengenalan Artificial Intelligence", tidak sesuai isi pesan. Kolom lainnya benar.*
+
+![Versi 1: rapat divisi](screenshots/v1_rapat_divisi.png)
+
+*Gambar: pada versi 1, "rapat divisi" berubah menjadi "Rapat Persiapan Program Kerja Divisi".*
+
+**Dugaan penyebab:** label `nama_acara` pada data latih sering berbeda dari teks pesan. Dugaan ini sejalan dengan data kanonik, tempat hanya 19,4% `nama_acara` yang literal. Data tersebut juga memuat nama berpola serupa, misalnya "Webinar Pengenalan Local LLM". Hubungan sebab-akibatnya belum diuji secara terpisah.
+
+#### 6.2.2 Sesudah Training Ulang
+
+![Training ulang: rapat divisi](screenshots/ulang_rapat_divisi.jpeg)
+
+*Gambar: nama acara "Rapat divisi" sesuai isi pesan. Model dasar membungkus JSON dengan markdown, padahal dilarang.*
+
+![Training ulang: seminar AI](screenshots/ulang_seminar_ai.jpeg)
+
+*Gambar: nama acara "Seminar AI" sesuai pesan, dan `waktu_selesai` bernilai `null` karena tidak disebutkan. Model dasar mengarang jam selesai "11:00".*
+
+![Training ulang: futsal angkatan](screenshots/ulang_futsal.jpeg)
+
+*Gambar: rentang waktu 16:00–18:00 terbaca benar dengan nama "Futsal angkatan". Model dasar menulis "Futsal Angkatan 8"; angka 8 berasal dari tanggal.*
+
+![Training ulang: pesan bukan jadwal](screenshots/ulang_non_event.jpeg)
+
+*Gambar: untuk pesan bukan jadwal, model fine-tuned menjawab `is_event: false`. Model dasar membalas dengan kalimat obrolan, bukan JSON.*
 
 ---
 
@@ -820,6 +852,7 @@ After:
 | `evaluation/results/` | Hasil benchmark |
 | `evaluation/verify_v4.py`, `verify_val.py` | Verifikasi hasil notebook v4 |
 | `docs/` | Dokumentasi data, laporan, verifikasi v4 |
+| `docs/screenshots/` | Tangkapan layar antarmuka Gradio |
 
 `docs/DATA_DOCUMENTATION.md` menjelaskan dataset kanonik dan belum mencakup dataset extractive.
 
